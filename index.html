@@ -60,6 +60,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 <header class="wrap hero">
 <div>
 <h1>Dr. Shambhavi Dube</h1>
+<p style="color:var(--red);font-weight:600;margin:0 0 6px">Safer Infrastructure Built for the Future</p>
 <p class="role">Structural Engineer · Postdoctoral Fellow, TU Wien · PhD, IIT Kanpur</p>
 <p>I help infrastructure owners, engineers and decision-makers understand how safe their bridges and buildings really are, and how to keep them safe for longer with a lower carbon footprint. My work combines full-scale laboratory testing, field data and nonlinear finite element modelling.</p>
 <div class="stats"><div><b>5</b>journal articles</div><div><b>14</b>conference papers</div><div><b>8+</b>years of funded research</div></div>
@@ -99,39 +100,65 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 <p>I have presented at the World, European and U.S. National Conferences on Earthquake Engineering, and in 2026 received the Young Researchers Award of the European Association for Earthquake Engineering.</p></div>
 <div><p class="quote">Safer infrastructure protects lives, saves public money, reduces carbon and builds trust between people and the structures they use every day.</p>
 <h3 style="margin-top:24px">Partners &amp; collaborators</h3>
-<div class="partners"><span>PNC Infratech</span><span>BARC Mumbai</span><span>IIT Kanpur</span><span>TU Wien</span><span>TU Munich</span></div></div>
+<div class="partners"><span>PNC Infratech</span><span>BARC Mumbai</span><span>Idaho National Laboratory</span><span>IIT Kanpur</span><span>TU Wien</span><span>TU Munich</span></div></div>
 </div></section>
 
 <style>
-.ra{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;margin-bottom:36px}
-.ra svg{width:100%;height:auto;display:block}
-.photos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.photos figure{margin:0}.photos img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border:1px solid var(--line)}
-.photos figcaption{font-size:13px;color:var(--mut);padding-top:4px}
-@media(max-width:760px){.ra{grid-template-columns:1fr}}
+.goal{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:24px}
+.goal b{font-size:clamp(22px,2.6vw,30px);color:var(--blue);font-weight:600}
+.journey{list-style:none;padding:0;margin:0 0 40px;display:grid;gap:20px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(16px,3vw,36px);background:var(--bg);border:1px solid var(--line);padding:clamp(16px,2.5vw,28px)}
+.stage .when{font-size:14px;font-weight:600;color:var(--blue)}.stage.now .when{color:var(--red)}
+.stage h3{font-size:21px;margin:.25em 0 .4em}.stage p{margin:0 0 .6em;font-size:16px}
+.stage .meta{font-size:14px;color:var(--mut)}
+.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;align-content:start}
+.pics figure{margin:0}.pics img,.pics svg{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border:1px solid var(--line)}
+.pics figcaption{font-size:13px;color:var(--mut);padding-top:4px}
+.pics .wide{grid-column:1/-1}.pics .wide svg{aspect-ratio:400/260}
+@media(max-width:760px){.stage{grid-template-columns:1fr}}
 </style>
 <section id="research" class="band alt"><div class="wrap">
-<h2>Research areas</h2>
-<p class="mut" style="max-width:68ch">One goal runs through every stage of my work: safer and sustainable built infrastructure.</p>
-<div class="ra">
-<svg viewBox="0 0 520 440" role="img" aria-label="Research journey: MTech, PhD, post-PhD and postdoc around the goal of safer and sustainable infrastructure">
-<g fill="none" stroke-width="2.5">
-<circle cx="150" cy="140" r="105" stroke="var(--blue)"/><circle cx="370" cy="140" r="105" stroke="var(--blue)"/>
-<circle cx="150" cy="305" r="105" stroke="var(--blue)"/><circle cx="370" cy="305" r="105" stroke="var(--red)"/>
-<circle cx="260" cy="222" r="78" stroke="var(--blue)" stroke-width="5" fill="var(--bg)"/></g>
-<g font-family="Literata,serif" text-anchor="middle" fill="var(--ink)">
-<text x="260" y="214" font-size="17" font-weight="600">Safer &amp;</text><text x="260" y="234" font-size="17" font-weight="600">sustainable</text><text x="260" y="254" font-size="17" font-weight="600">infrastructure</text>
-<text x="120" y="92" font-size="16" font-weight="600" fill="var(--blue)">PhD</text><text x="115" y="115" font-size="15">Prestressed</text><text x="115" y="134" font-size="15">concrete bridges</text>
-<text x="405" y="92" font-size="16" font-weight="600" fill="var(--blue)">MTech</text><text x="405" y="115" font-size="15">Ground motion</text><text x="405" y="134" font-size="15">for nuclear plants</text>
-<text x="115" y="335" font-size="16" font-weight="600" fill="var(--blue)">Post-PhD</text><text x="115" y="358" font-size="15">Timber-masonry</text><text x="115" y="377" font-size="15">retrofit with ECC</text>
-<text x="405" y="335" font-size="16" font-weight="600" fill="var(--red)">TU Wien · DYNACLAY</text><text x="405" y="358" font-size="15">Low-carbon earth</text><text x="405" y="377" font-size="15">&amp; metamaterials</text></g>
-</svg>
-<div class="photos">
-<figure><img src="bridge.jpg" alt="National highway bridge, partially continuous over three 25 m spans"><figcaption>Highway bridge studied in PhD</figcaption></figure>
-<figure><img src="crack.jpg" alt="Shear crack pattern on a tested prestressed girder"><figcaption>Shear cracking in a debonded girder</figcaption></figure>
-<figure><img src="house1.jpg" alt="Timber-framed masonry house on the shake table"><figcaption>Timber-masonry house on shake table</figcaption></figure>
-<figure><img src="house2.jpg" alt="Masonry house strengthened with ECC overlay"><figcaption>Same house retrofitted with ECC</figcaption></figure>
-</div></div>
+<h2>Research</h2>
+<div class="goal"><b>Safer Infrastructure Built for the Future</b><span class="mut">One goal across every stage of my work</span></div>
+<ol class="journey">
+<li class="stage now"><div><div class="when">2027–2028 · TU Munich · Principal investigator</div><h3>Digital twins for ageing bridges</h3>
+<p>Laura Bassi Fellowship project: “Digital twins for detecting hidden damage and prestress loss in ageing bridges”, combining sensor data with high-fidelity models of prestressed concrete bridges.</p>
+<p class="meta">Host: Prof. Roland Wüchner, Chair of Structural Analysis</p></div>
+<div class="pics"><figure class="wide"><svg viewBox="0 0 400 260" role="img" aria-label="Illustration of a bridge digital twin: a physical bridge with sensors linked to a virtual wireframe model">
+<rect width="400" height="260" fill="#eef2f7"/>
+<g stroke="#1f3a5f" stroke-width="1" opacity=".55" fill="none" stroke-dasharray="3 3">
+<path d="M30 86 H370"/><path d="M30 100 H370"/>
+<path d="M70 86 V100 M110 86 V100 M150 86 V100 M190 86 V100 M230 86 V100 M270 86 V100 M310 86 V100 M350 86 V100"/>
+<path d="M70 86 L110 100 L150 86 L190 100 L230 86 L270 100 L310 86 L350 100"/>
+<path d="M140 100 V140 M260 100 V140"/></g>
+<path d="M30 86 Q200 70 370 86" fill="none" stroke="#7a1f2b" stroke-width="2"/>
+<text x="30" y="58" font-family="Literata,serif" font-size="13" fill="#1f3a5f" font-weight="600">Virtual model</text>
+<text x="370" y="58" font-family="Literata,serif" font-size="12" fill="#7a1f2b" text-anchor="end">predicted prestress loss</text>
+<g stroke="#5a6473" stroke-width="1" stroke-dasharray="2 4"><path d="M110 160 V104 M200 160 V104 M290 160 V104"/></g>
+<rect x="20" y="166" width="360" height="16" fill="#9aa5b4" stroke="#1a2332"/>
+<rect x="20" y="182" width="360" height="6" fill="#6b7686"/>
+<path d="M130 188 h24 l-4 50 h-16z M246 188 h24 l-4 50 h-16z" fill="#8b95a3" stroke="#1a2332"/>
+<path d="M0 238 H400" stroke="#1a2332" stroke-width="2"/>
+<path d="M186 172 l6 10 l-4 4" stroke="#7a1f2b" stroke-width="1.5" fill="none"/>
+<g fill="#7a1f2b"><circle cx="110" cy="166" r="5"/><circle cx="200" cy="166" r="5"/><circle cx="290" cy="166" r="5"/></g>
+<text x="20" y="225" font-family="Literata,serif" font-size="13" fill="#1a2332" font-weight="600">Ageing bridge + sensors</text>
+<text x="380" y="225" font-family="Literata,serif" font-size="12" fill="#5a6473" text-anchor="end">hidden damage</text>
+</svg><figcaption>Concept: a virtual model updated from sensors to reveal hidden damage</figcaption></figure></div></li>
+<li class="stage now"><div><div class="when">2026 · TU Wien · Project lead</div><h3>DYNACLAY: vibration of low-carbon earth</h3>
+<p>A €27,000 pilot project I lead across three TU Wien institutes (Mechanics &amp; Structural Dynamics, Structural Concrete, Building Physics) on the dynamics and vibration control of textile-reinforced earth for floors and walls.</p>
+<p class="meta">Experimental modal analysis with laser vibrometry and accelerometers; sustainable metamaterials for vibration control.</p></div>
+<div class="pics"><figure><img src="p_lab.jpg" alt="Shambhavi Dube with a laser vibrometer test setup"><figcaption>Laser vibrometer test setup</figcaption></figure><figure><img src="p_panel.jpg" alt="Textile-reinforced earth panel being prepared"><figcaption>Textile-reinforced earth panel</figcaption></figure><figure><img src="p_mode1.jpg" alt="Measured vibration mode shape of the panel"><figcaption>Measured mode shape</figcaption></figure><figure><img src="p_mode3.jpg" alt="Higher vibration mode shape of the panel"><figcaption>Higher mode</figcaption></figure></div></li>
+<li class="stage"><div><div class="when">2025–2026 · IIT Kanpur · Postdoc</div><h3>Seismic retrofit of timber-framed masonry</h3>
+<p>Shake-table tests on a full-scale traditional timber-framed (Dhajji-Dewari) masonry house, before and after strengthening with Engineered Cementitious Composites (ECC). Also energy-dissipating aluminium shear dampers for industrial truss moment frames.</p></div>
+<div class="pics"><figure><img src="house1.jpg" alt="Timber-framed masonry house on the shake table"><figcaption>House on the shake table</figcaption></figure><figure><img src="house2.jpg" alt="Same house strengthened with ECC overlay"><figcaption>Retrofitted with ECC</figcaption></figure></div></li>
+<li class="stage"><div><div class="when">PhD 2025 · IIT Kanpur · Industry funded (PNC Infratech)</div><h3>Shear in prestressed concrete bridge girders</h3>
+<p>On a national highway bridge, partially continuous over three 25 m spans, all 380 girders developed shear cracking. I tested pretensioned girders with 0, 25, 50 and 75% strand debonding to failure, and developed the retrofit (epoxy injection and steel-plate shear strengthening), verified by a full load test.</p>
+<p class="meta">Results published in <em>PCI Journal</em>, <em>Structures</em> and <em>The Indian Concrete Journal</em>.</p></div>
+<div class="pics"><figure><img src="p_bridge.jpg" alt="Underside of the national highway bridge"><figcaption>The highway bridge</figcaption></figure><figure><img src="p_cracks.jpg" alt="Diagonal shear cracks marked on a girder web"><figcaption>Shear cracks on site</figcaption></figure><figure><img src="p_girder50.jpg" alt="Shear failure of a 50 percent debonded girder in the lab"><figcaption>50% debonded girder at failure</figcaption></figure><figure><img src="crack.jpg" alt="Diagonal shear crack in a fully bonded girder"><figcaption>Fully bonded girder</figcaption></figure></div></li>
+<li class="stage"><div><div class="when">MTech 2017 · IIIT Hyderabad · with BARC Mumbai &amp; Idaho National Laboratory, USA</div><h3>Ground motion for nuclear power plant siting</h3>
+<p>From 105 strong-motion records (22 events, M3.3–5.9) in the Idaho National Laboratory network, I estimated site attenuation (κ₀ ≈ 0.015 s) and path attenuation Q(f) = 35f<sup>0.96</sup>. These inputs feed ground-motion models and synthetic records for soil–structure interaction and fragility analysis.</p></div>
+<div class="pics"><figure><img src="p_inl.jpg" alt="Map of strong-motion stations on the Snake River Plain, Idaho"><figcaption>INL station network, Snake River Plain</figcaption></figure></div></li>
+</ol>
 <h3>Research interests</h3>
 <div class="cols" id="themes"></div>
 </div></section>
@@ -148,7 +175,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 <div class="cols" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">
 <div><h2>Research experience</h2>
 <ol class="tl">
-<li><time>2027</time><div><h3>Postdoctoral Fellow (incoming)</h3><p>Technical University of Munich, Chair of Structural Analysis · Host: Prof. Dr.-Ing. habil. Roland Wüchner</p><ul><li>High-fidelity digital twins for prestressed concrete bridges</li></ul></div></li>
+<li><time>2027–2028</time><div><h3>Laura Bassi Fellow &amp; Principal Investigator (incoming)</h3><p>Technical University of Munich, Chair of Structural Analysis · Host: Prof. Dr.-Ing. habil. Roland Wüchner</p><ul><li>Digital twins for detecting hidden damage and prestress loss in ageing bridges</li></ul></div></li>
 <li><time>Apr–Dec 2026</time><div><h3>Postdoctoral Fellow</h3><p>Technische Universität Wien, Vienna, Austria</p><ul><li>Performance of structures built with sustainable materials under multi-hazard loading</li><li>Leading the funded interdisciplinary project DYNACLAY on dynamics of low-carbon textile-reinforced earth</li></ul></div></li>
 <li><time>Jun 2025–Mar 2026</time><div><h3>Postdoctoral Fellow</h3><p>Indian Institute of Technology Kanpur</p><ul><li>Retrofitting of an industrial steel structure; energy dissipation of truss moment frames using Al-SYD</li><li>Shake-table testing of timber-framed masonry and strengthening with ECC</li><li>Proposal development and research mentoring</li></ul></div></li>
 </ol></div>
@@ -160,7 +187,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 </ol>
 <h3 style="margin-top:28px">Funded projects</h3>
 <ul class="list">
-<li><span>2026 · TU Wien · Principal investigator · €27,000</span>DYNACLAY: pilot project on vibration control of textile-reinforced earth structures, bringing together three TU Wien institutes</li>
+<li><span>2026 · TU Wien · Project lead · €27,000</span>DYNACLAY: pilot project on vibration control of textile-reinforced earth structures, bringing together three TU Wien institutes</li>
 <li><span>2025–26 · PNC Infratech, Agra · Postdoctoral fellow</span>Design and Analysis of Box Culvert Minor Bridge</li>
 <li><span>2022–25 · PNC Infratech, Agra · Senior Research Assistant</span>Shear Performance of Partially Debonded Pretensioned Girders</li>
 </ul></div>
@@ -237,7 +264,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 <h2>Service &amp; leadership</h2>
 <div class="cols">
 <div><h3>Professional service</h3><ul class="list">
-<li><span>Journal reviewer</span><em>Structures</em>; ASCE <em>Journal of Performance of Constructed Facilities</em></li>
+<li><span>Journal reviewer</span><em>Structures</em> (Elsevier); ASCE <em>Journal of Performance of Constructed Facilities</em></li>
 <li><span>13NCEE, Portland, 2026</span>Session Chair</li>
 <li><span>13NCEE, Portland, 2026</span>Judge, EERI Seismic Design Competition</li></ul></div>
 <div><h3>Institute service, IIT Kanpur</h3><ul class="list">
@@ -273,12 +300,12 @@ const themes=[
 document.getElementById('themes').innerHTML=themes.map(t=>`<div style="border-top:3px solid var(--blue);padding-top:14px"><h3>${t[0]}</h3><p class="mut sm" style="margin:0">${t[1]}</p></div>`).join('');
 
 const awards=[
-["2027","Laura Bassi Postdoctoral Fellowship","Technical University of Munich"],
-["2026","EAEE Young Researchers Award","18th European Conference on Earthquake Engineering, Berlin"],
-["2021–22","Gymkhana All-Rounder Award","IIT Kanpur"],
-["2021–22","Gymkhana Community Service Award","IIT Kanpur, for COVID-19 contributions"],
-["2015–17","Dean’s List for Academic Excellence","IIIT Hyderabad, four semesters"],
-["2015–22","Government of India scholarships","JRF (IIIT Hyderabad) and SRF (IIT Kanpur)"]];
+["2027–28","Laura Bassi Fellowship","TU Munich: competitive fellowship to lead my own project as principal investigator"],
+["2026","EAEE Young Researchers Award","European Association for Earthquake Engineering, awarded every four years; presented at 18th ECEE, Berlin"],
+["2021–22","Gymkhana All-Rounder Award","IIT Kanpur: excellence across academics, innovation, sports, culture and student leadership"],
+["2021–22","Gymkhana Community Service Award","IIT Kanpur: COVID-19 relief, including vaccination drives, oxygen and plasma support"],
+["2015–17","Dean’s List for Academic Excellence","IIIT Hyderabad: all four semesters of the MTech"],
+["2015–22","GATE &amp; Government of India fellowships","Master’s (IIIT Hyderabad) and PhD (IIT Kanpur)"]];
 document.getElementById('awardlist').innerHTML=awards.map(a=>`<div style="border-top:3px solid var(--red);padding-top:14px"><div class="sm" style="color:var(--red);font-weight:600">${a[0]}</div><h3 style="margin:.2em 0">${a[1]}</h3><p class="mut sm" style="margin:0">${a[2]}</p></div>`).join('');
 
 const D="<b>Dube, S.</b>";
