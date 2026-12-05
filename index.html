@@ -227,7 +227,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 <div class="lb" id="lb" role="dialog" aria-label="Photo viewer"><button aria-label="Close">×</button><img alt=""><p></p></div>
 <style>
 .mapwrap{background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(10px,2vw,20px);box-shadow:0 8px 24px -12px rgba(20,30,50,.12)}
-#map{position:relative;width:100%;aspect-ratio:2/1;min-height:260px}
+#map{position:relative;width:100%;aspect-ratio:2.2/1;min-height:260px;overflow:hidden;border-radius:10px}
 #map svg{position:absolute;inset:0;width:100%;height:100%}
 .legend{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;color:var(--mut);margin-top:10px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
@@ -249,19 +249,19 @@ const el=document.getElementById('map'),tip=document.getElementById('tip');
 fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then(r=>r.json()).then(w=>{
  const land=topojson.feature(w,w.objects.countries);
  const draw=()=>{const W=el.clientWidth,H=el.clientHeight;el.querySelector('svg')?.remove();
-  const pr=d3.geoNaturalEarth1().rotate([-20,0]).fitExtent([[4,4],[W-4,H-4]],{type:'Sphere'});const pa=d3.geoPath(pr);
+  const pr=d3.geoNaturalEarth1().rotate([-15,0]).fitExtent([[10,10],[W-10,H-10]],{type:'MultiPoint',coordinates:[[-128,8],[100,8],[-128,62],[100,62]]});const pa=d3.geoPath(pr);
   const svg=d3.select(el).insert('svg','.tip').attr('viewBox',`0 0 ${W} ${H}`);
-  svg.append('path').attr('d',pa({type:'Sphere'})).attr('fill','#f3f6fa');
+  svg.attr('style','overflow:hidden');svg.append('rect').attr('width',W).attr('height',H).attr('fill','#f3f6fa');
   svg.append('g').selectAll('path').data(land.features).join('path').attr('d',pa).attr('fill','#dfe6ee').attr('stroke','#fff').attr('stroke-width',.5);
   const hub=P.find(p=>p[0]=='Kanpur');
   svg.append('g').selectAll('path').data(P.filter(p=>p[0]!='Kanpur'&&p[4]>0)).join('path').attr('class','arc')
-   .attr('d',p=>pa({type:'LineString',coordinates:[[hub[1],hub[2]],[p[1],p[2]]]})).attr('fill','none')
+   .attr('d',p=>{const a=pr([hub[1],hub[2]]),b=pr([p[1],p[2]]);const mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,d=Math.hypot(b[0]-a[0],b[1]-a[1]);return `M${a[0]},${a[1]} Q${mx},${my-d*0.28} ${b[0]},${b[1]}`}).attr('fill','none')
    .attr('stroke',p=>p[4]==2?'#1f3a5f':'#7a1f2b').attr('stroke-opacity',p=>p[4]==2?.45:.55).attr('stroke-width',1.4).attr('stroke-dasharray',p=>p[4]==2?'4 4':null);
   const g=svg.append('g').selectAll('g').data(P).join('g').attr('transform',p=>`translate(${pr([p[1],p[2]])})`);
   g.append('circle').attr('r',p=>p[4]==1?5:3.5).attr('fill',p=>p[4]==2?'#fff':base.has(p[0])?'#7a1f2b':'#1f3a5f').attr('stroke',p=>p[4]==2?'#1f3a5f':'#fff').attr('stroke-width',1.5).style('cursor','pointer')
    .on('mouseenter',(e,p)=>{const [x,y]=pr([p[1],p[2]]);tip.textContent=p[0]+' · '+p[3];tip.style.left=x+'px';tip.style.top=y+'px';tip.style.opacity=1}).on('mouseleave',()=>tip.style.opacity=0);
-  if(W>560){const lab=["Kanpur","Vienna","Berlin","Milan","Portland","Hyderabad","San Antonio","Crete"];
-   g.filter(p=>lab.includes(p[0])).append('text').text(p=>p[0]).attr('x',7).attr('y',p=>p[0]=='Milan'||p[0]=='Hyderabad'?12:-6).attr('font-size',11.5).attr('font-family','Inter,sans-serif').attr('fill','#1a2332').attr('paint-order','stroke').attr('stroke','#fff').attr('stroke-width',3);}
+  if(W>560){const lab=["Kanpur","Vienna","Berlin","Milan","Rome","Portland","Hyderabad","Mumbai","San Antonio","Crete","Munich"];
+   g.filter(p=>lab.includes(p[0])).append('text').text(p=>p[0]).attr('x',7).attr('y',p=>['Milan','Hyderabad','Rome','Mumbai','Munich'].includes(p[0])?13:-6).attr('x',p=>['Munich','Mumbai'].includes(p[0])?-7:7).attr('text-anchor',p=>['Munich','Mumbai'].includes(p[0])?'end':'start').attr('font-size',11.5).attr('font-family','Inter,sans-serif').attr('fill','#1a2332').attr('paint-order','stroke').attr('stroke','#fff').attr('stroke-width',3);}
  };
  draw();let t;new ResizeObserver(()=>{clearTimeout(t);t=setTimeout(draw,150)}).observe(el);
 }).catch(()=>{el.innerHTML='<p class="mut" style="padding:20px">Map could not load.</p>'});
