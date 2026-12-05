@@ -54,28 +54,28 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 @media(max-width:900px){nav b{display:none}nav .scroll{margin-left:0}}
 </style>
 <nav><div class="wrap"><b>Dr. Shambhavi Dube</b><div class="scroll">
-<a href="#about">About</a><a href="#range">Areas</a><a href="#research">Projects</a><a href="#experience">Experience</a><a href="#news">Highlights</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#sports">Sports</a><a href="#awards">Awards</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+<a href="#about">About</a><a href="#range">Areas</a><a href="#research">Projects</a><a href="#experience">Experience</a><a href="#news">Highlights</a><a href="#footprint">Map</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#sports">Sports</a><a href="#awards">Awards</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
 </div></div></nav>
 <style>
-.hero-band{background:linear-gradient(135deg,#16304f 0%,#1f3a5f 55%,#2a4a73 100%);color:#fff;position:relative;overflow:hidden}
-.hero-band::after{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 85% 20%,rgba(232,201,160,.18),transparent 70%);pointer-events:none}
+.hero-band{background:linear-gradient(180deg,#f3f6fa 0%,#eaf0f6 100%);color:var(--ink);position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-band::after{content:"";position:absolute;inset:0;background:radial-gradient(520px 320px at 85% 25%,rgba(31,58,95,.07),transparent 70%);pointer-events:none}
 .hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(48px,7vw,96px) clamp(72px,9vw,120px);position:relative;z-index:1}
-.kicker{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:#e8c9a0;background:rgba(232,201,160,.12);border:1px solid rgba(232,201,160,.35);padding:6px 12px;border-radius:999px;margin-bottom:20px}
-.kicker i{width:7px;height:7px;border-radius:50%;background:#e8c9a0;display:inline-block}
-.hero h1{font-size:clamp(40px,6vw,64px);line-height:1.02;margin:0 0 12px;color:#fff;letter-spacing:-.02em}
-.tag{font-family:Literata,serif;font-size:clamp(19px,2.2vw,24px);color:#e8c9a0;margin:0 0 14px;font-weight:500}
-.role{font-size:16px;color:rgba(255,255,255,.78);margin:0 0 18px}
-.hero p.lead{font-size:17.5px;line-height:1.65;color:rgba(255,255,255,.92);max-width:60ch;margin:0}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--red);background:#fff;border:1px solid #e6d3d6;padding:6px 12px;border-radius:999px;margin-bottom:20px}
+.kicker i{width:7px;height:7px;border-radius:50%;background:var(--red);display:inline-block}
+.hero h1{font-size:clamp(40px,6vw,64px);line-height:1.02;margin:0 0 12px;color:var(--blue);letter-spacing:-.02em}
+.tag{font-family:Literata,serif;font-size:clamp(19px,2.2vw,24px);color:var(--red);margin:0 0 14px;font-weight:500}
+.role{font-size:16px;color:var(--mut);margin:0 0 18px}
+.hero p.lead{font-size:17.5px;line-height:1.65;color:var(--ink);max-width:60ch;margin:0}
 .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.badges span{font-size:13.5px;padding:6px 12px;border-radius:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18)}
-.badges b{color:#e8c9a0;font-weight:600}
+.badges span{font-size:13.5px;padding:6px 12px;border-radius:8px;background:#fff;border:1px solid var(--line)}
+.badges b{color:var(--red);font-weight:600}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1.5px solid rgba(255,255,255,.55);color:#fff;text-decoration:none;font-size:15px;font-weight:500;transition:background .2s}
-.btn:hover{background:rgba(255,255,255,.1)}
-.btn.p{background:#e8c9a0;border-color:#e8c9a0;color:#16304f}.btn.p:hover{background:#f1d8b6}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1.5px solid var(--blue);color:var(--blue);background:#fff;text-decoration:none;font-size:15px;font-weight:500;transition:background .2s}
+.btn:hover{background:#eef2f7}
+.btn.p{background:var(--blue);border-color:var(--blue);color:#fff}.btn.p:hover{background:#2a4a73}
 .portrait{margin:0;justify-self:center;width:100%;max-width:400px;position:relative}
-.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;display:block;border-radius:18px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
-.portrait::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1.5px solid rgba(232,201,160,.5);border-radius:20px;z-index:-1}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;display:block;border-radius:18px;box-shadow:0 24px 50px -24px rgba(20,30,50,.35)}
+.portrait::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1.5px solid rgba(122,31,43,.35);border-radius:20px;z-index:-1}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;background:#fff;border-radius:14px;box-shadow:0 18px 40px -20px rgba(20,30,50,.35);margin-top:-44px;position:relative;z-index:2}
 .stats div{padding:20px 22px;font-size:14px;color:var(--mut);border-left:1px solid var(--line)}.stats div:first-child{border-left:0}
 .stats b{display:block;font-size:clamp(26px,3vw,36px);color:var(--blue);line-height:1.1;margin-bottom:2px}
@@ -226,6 +226,47 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 </div></div></section>
 <div class="lb" id="lb" role="dialog" aria-label="Photo viewer"><button aria-label="Close">×</button><img alt=""><p></p></div>
 <style>
+.mapwrap{background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(10px,2vw,20px);box-shadow:0 8px 24px -12px rgba(20,30,50,.12)}
+#map{position:relative;width:100%;aspect-ratio:2/1;min-height:260px}
+#map svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;color:var(--mut);margin-top:10px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.tip{position:absolute;pointer-events:none;background:var(--blue);color:#fff;font-size:13px;padding:6px 10px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-130%);opacity:0;transition:opacity .15s}
+@media (prefers-reduced-motion:no-preference){.arc{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 2.2s ease forwards}@keyframes draw{to{stroke-dashoffset:0}}}
+</style>
+<section id="footprint" class="band"><div class="wrap">
+<h2>Research footprint</h2>
+<p class="mut" style="max-width:70ch;margin-top:0">From IIT Kanpur to laboratories and conferences across Europe and North America. Hover over a point to see what took me there.</p>
+<div class="mapwrap"><div id="map" aria-label="World map of places connected to my research"><div class="tip" id="tip"></div></div>
+<div class="legend"><span><i style="background:#7a1f2b"></i>Study and research base</span><span><i style="background:#1f3a5f"></i>Conference or visit</span><span><i style="background:#fff;border:2px solid #1f3a5f"></i>Upcoming 2027</span></div></div>
+</div></section>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>{
+const P=[["Kanpur", 80.33, 26.45, "PhD & postdoc, IIT Kanpur", 1], ["Hyderabad", 78.35, 17.45, "MTech, IIIT Hyderabad", 1], ["New Delhi", 77.19, 28.55, "Project, IIT Delhi", 1], ["Varanasi", 82.99, 25.26, "Project, IIT (BHU)", 0], ["Lucknow", 80.95, 26.85, "BTech", 0], ["Mumbai", 72.92, 19.02, "Thesis with BARC", 1], ["Agra", 78.01, 27.18, "PNC Infratech", 0], ["Vienna", 16.37, 48.21, "Postdoc, TU Wien", 1], ["Munich", 11.58, 48.14, "Laura Bassi Fellow, TUM", 1], ["Berlin", 13.4, 52.52, "ECEE 2026 \u00b7 EAEE award", 1], ["Milan", 9.19, 45.46, "WCEE 2024", 1], ["Rome", 12.5, 41.9, "BEI 2023", 1], ["Portland", -122.68, 45.52, "13NCEE 2026", 1], ["Corvallis", -123.26, 44.56, "Oregon State field tour", 0], ["Stuttgart", 9.18, 48.78, "Earth Builder Summit 2027", 2], ["Crete", 25.13, 35.34, "COMPDYN 2027", 2], ["San Antonio", -98.49, 29.42, "NAMC 2027", 2]];
+const base=new Set(["Kanpur","Hyderabad","New Delhi","Mumbai","Vienna","Munich","Lucknow","Varanasi","Agra"]);
+const el=document.getElementById('map'),tip=document.getElementById('tip');
+fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then(r=>r.json()).then(w=>{
+ const land=topojson.feature(w,w.objects.countries);
+ const draw=()=>{const W=el.clientWidth,H=el.clientHeight;el.querySelector('svg')?.remove();
+  const pr=d3.geoNaturalEarth1().rotate([-20,0]).fitExtent([[4,4],[W-4,H-4]],{type:'Sphere'});const pa=d3.geoPath(pr);
+  const svg=d3.select(el).insert('svg','.tip').attr('viewBox',`0 0 ${W} ${H}`);
+  svg.append('path').attr('d',pa({type:'Sphere'})).attr('fill','#f3f6fa');
+  svg.append('g').selectAll('path').data(land.features).join('path').attr('d',pa).attr('fill','#dfe6ee').attr('stroke','#fff').attr('stroke-width',.5);
+  const hub=P.find(p=>p[0]=='Kanpur');
+  svg.append('g').selectAll('path').data(P.filter(p=>p[0]!='Kanpur'&&p[4]>0)).join('path').attr('class','arc')
+   .attr('d',p=>pa({type:'LineString',coordinates:[[hub[1],hub[2]],[p[1],p[2]]]})).attr('fill','none')
+   .attr('stroke',p=>p[4]==2?'#1f3a5f':'#7a1f2b').attr('stroke-opacity',p=>p[4]==2?.45:.55).attr('stroke-width',1.4).attr('stroke-dasharray',p=>p[4]==2?'4 4':null);
+  const g=svg.append('g').selectAll('g').data(P).join('g').attr('transform',p=>`translate(${pr([p[1],p[2]])})`);
+  g.append('circle').attr('r',p=>p[4]==1?5:3.5).attr('fill',p=>p[4]==2?'#fff':base.has(p[0])?'#7a1f2b':'#1f3a5f').attr('stroke',p=>p[4]==2?'#1f3a5f':'#fff').attr('stroke-width',1.5).style('cursor','pointer')
+   .on('mouseenter',(e,p)=>{const [x,y]=pr([p[1],p[2]]);tip.textContent=p[0]+' · '+p[3];tip.style.left=x+'px';tip.style.top=y+'px';tip.style.opacity=1}).on('mouseleave',()=>tip.style.opacity=0);
+  if(W>560){const lab=["Kanpur","Vienna","Berlin","Milan","Portland","Hyderabad","San Antonio","Crete"];
+   g.filter(p=>lab.includes(p[0])).append('text').text(p=>p[0]).attr('x',7).attr('y',p=>p[0]=='Milan'||p[0]=='Hyderabad'?12:-6).attr('font-size',11.5).attr('font-family','Inter,sans-serif').attr('fill','#1a2332').attr('paint-order','stroke').attr('stroke','#fff').attr('stroke-width',3);}
+ };
+ draw();let t;new ResizeObserver(()=>{clearTimeout(t);t=setTimeout(draw,150)}).observe(el);
+}).catch(()=>{el.innerHTML='<p class="mut" style="padding:20px">Map could not load.</p>'});
+}</script>
+<style>
 .tl{list-style:none;padding:0;margin:0}
 .tl li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
 .tl time{color:var(--red);font-weight:600;font-size:15px;white-space:nowrap}
@@ -244,14 +285,14 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 <div><h2>Education</h2>
 <ol class="tl">
 <li><time>2025</time><div><h3>PhD, Civil Engineering (Structural)</h3><p>IIT Kanpur · CGPA 9.0/10 · Advisor: Prof. Durgesh C. Rai</p><ul><li>Dissertation: Effect of Strand Debonding on Shear Capacity of Pretensioned Concrete Bridge Girders</li></ul></div></li>
-<li><time>2017</time><div><h3>MTech, Computer Aided Structural Engineering</h3><p>IIIT Hyderabad · CGPA 9.18/10</p><ul><li>Thesis: Anelastic attenuation and decay factors from intra-plate ground motion records</li><li>Research project at IIT Delhi with Prof. K. S. Rao (2016): seismic behaviour of buildings on hill slopes</li></ul></div></li>
+<li><time>2017</time><div><h3>MTech, Computer Aided Structural Engineering</h3><p>IIIT Hyderabad · CGPA 9.18/10</p><ul><li>Thesis, jointly with BARC Mumbai: Anelastic attenuation and decay factors from intra-plate ground motion records</li><li>Research project at IIT Delhi with Prof. K. S. Rao (2016): seismic behaviour of buildings on hill slopes</li></ul></div></li>
 <li><time>2014</time><div><h3>BTech, Civil Engineering</h3><p>Uttar Pradesh Technical University, Lucknow · First division with honours</p><ul><li>Project at IIT (BHU) Varanasi with Prof. S. K. Gupta (2014): anti-erosion and flood protection works in Zimithang township</li></ul></div></li>
 </ol>
 <h3 style="margin-top:28px">Funded projects</h3>
 <ul class="list">
 <li><span>2026 · TU Wien · Project lead · €27,000</span>DYNACLAY: pilot project on vibration control of textile-reinforced earth structures, bringing together three TU Wien institutes</li>
 <li><span>2025–26 · PNC Infratech, Agra · Postdoctoral fellow</span>Design and Analysis of Box Culvert Minor Bridge</li>
-<li><span>2022–25 · PNC Infratech, Agra · Senior Research Assistant</span>Shear Performance of Partially Debonded Pretensioned Girders</li>
+<li><span>2018–24 · PNC Infratech, Agra · Senior Research Assistant</span>Shear Performance of Partially Debonded Pretensioned Girders</li>
 </ul></div>
 </div></div></section>
 
@@ -283,7 +324,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 <h3>Selected</h3><div class="pubf">
 <a class="pub-f" href="https://doi.org/10.1016/j.istruc.2025.110517"><small>Structures · 2025</small><strong>Experimental investigation of shear capacity in partially debonded concrete I-girders</strong><span>Dube &amp; Rai</span></a>
 <a class="pub-f" href="https://doi.org/10.15554/pcij71.2-02"><small>PCI Journal · 2026</small><strong>Rehabilitation for shear strength of prestressed girders with full load test verification</strong><span>Rai, Dube &amp; Singhal</span></a>
-<a class="pub-f" href="https://www.currentscience.ac.in/Volumes/130/08/0689.pdf"><small>Current Science · 2026</small><strong>The M<sub>w</sub> 7.7 Bhuj earthquake at 25 years: India’s earthquake preparedness</strong><span>Dube &amp; Rai</span></a>
+<a class="pub-f" href="https://doi.org/10.1061/JPCFEV.CFENG-5596"><small>ASCE J. Performance of Constructed Facilities</small><strong>Collapse mechanism of a bridge-size RC box culvert after scour-induced loss of soil support</strong><span>Vaishanav, Dube &amp; Rai</span></a>
 </div><h3>All publications</h3>
 <div class="tabs" id="ptabs"></div>
 <ol class="pubs" id="plist"></ol>
