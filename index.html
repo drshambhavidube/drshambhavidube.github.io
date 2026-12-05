@@ -262,7 +262,7 @@ const el=document.getElementById('map'),tip=document.getElementById('tip');
 fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then(r=>r.json()).then(w=>{
  const land=topojson.feature(w,w.objects.countries);
  const draw=()=>{const W=el.clientWidth,H=el.clientHeight;el.querySelector('svg')?.remove();
-  const pr=d3.geoNaturalEarth1().rotate([-90,0]).fitExtent([[20,16],[W-20,H-16]],{type:'MultiPoint',coordinates:[[-14,10],[-14,60],[-104,10],[-104,60]]});const pa=d3.geoPath(pr);
+  const pr=d3.geoNaturalEarth1().rotate([-90,0]).fitExtent([[20,16],[W-20,H-16]],{type:'MultiPoint',coordinates:[[-14,10],[-14,60],[-93,10],[-93,60]]});const pa=d3.geoPath(pr);
   const svg=d3.select(el).insert('svg','.tip').attr('viewBox',`0 0 ${W} ${H}`);
   svg.attr('style','overflow:hidden');svg.append('rect').attr('width',W).attr('height',H).attr('fill','#f3f6fa');
   svg.append('g').selectAll('path').data(land.features).join('path').attr('d',pa).attr('fill','#dfe6ee').attr('stroke','#fff').attr('stroke-width',.5);
