@@ -54,7 +54,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 @media(max-width:900px){nav b{display:none}nav .scroll{margin-left:0}}
 </style>
 <nav><div class="wrap"><b>Dr. Shambhavi Dube</b><div class="scroll">
-<a href="#about">About</a><a href="#range">Areas</a><a href="#research">Projects</a><a href="#experience">Experience</a><a href="#news">Highlights</a><a href="#footprint">Map</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#sports">Sports</a><a href="#awards">Awards</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+<a href="#home">Home</a><a href="#about">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#highlights">Highlights</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#leadership">Leadership</a><a href="#awards">Awards</a><a href="#contact">Contact</a>
 </div></div></nav>
 <style>
 .hero-band{background:linear-gradient(180deg,#f3f6fa 0%,#eaf0f6 100%);color:var(--ink);position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -81,7 +81,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 .stats b{display:block;font-size:clamp(26px,3vw,36px);color:var(--blue);line-height:1.1;margin-bottom:2px}
 @media(max-width:820px){.hero{grid-template-columns:1fr}.portrait{max-width:300px;order:-1}.stats{grid-template-columns:repeat(2,1fr)}.stats div:nth-child(3){border-left:0}.stats div{border-top:1px solid var(--line)}.stats div:nth-child(-n+2){border-top:0}}
 </style>
-<header class="hero-band"><div class="wrap hero">
+<header class="hero-band" data-page="home"><div class="wrap hero">
 <div>
 <div class="kicker"><i></i>Laura Bassi Fellow &amp; PI, TU Munich · 2027–28</div>
 <h1>Dr. Shambhavi Dube</h1>
@@ -93,7 +93,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 </div>
 <figure class="portrait"><img src="g_portrait.jpg" alt="Portrait of Dr. Shambhavi Dube"></figure>
 </div></header>
-<div class="wrap"><div class="stats"><div><b>5</b>journal articles</div><div><b>14</b>conference papers</div><div><b>9</b>research projects</div><div><b>3</b>countries of research</div></div></div>
+<div class="wrap" data-page="home"><div class="stats"><div><b>5</b>journal articles</div><div><b>14</b>conference papers</div><div><b>9</b>research projects</div><div><b>3</b>countries of research</div></div></div>
 <style>
 .areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:10px;margin-top:8px}
 .area{font:inherit;text-align:left;display:flex;flex-direction:column;justify-content:flex-start;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--blue);padding:14px 14px 16px;cursor:pointer;min-height:44px;color:var(--ink)}
@@ -101,7 +101,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 @media(min-width:1100px){.areas{grid-template-columns:repeat(7,minmax(0,1fr))}}
 .area:hover,.area[aria-pressed=true]{border-top-color:var(--red);background:var(--soft)}
 </style>
-<section id="range" class="band alt"><div class="wrap">
+<section id="range" data-page="home" class="band alt"><div class="wrap">
 <h2>Range of work</h2>
 <p class="mut" style="max-width:70ch;margin-top:0">From steel frames to prestressed bridges, historic masonry and low-carbon earth: one thread of testing, modelling and retrofit. Choose an area to see its projects.</p>
 <div class="areas"><button class="area" data-f="bridges" aria-pressed="false"><b>Bridges &amp; prestressed concrete</b><span>PSC girders, debonding, load testing</span></button><button class="area" data-f="steel" aria-pressed="false"><b>Steel structures &amp; energy dissipation</b><span>Truss moment frames, aluminium shear dampers</span></button><button class="area" data-f="masonry" aria-pressed="false"><b>Masonry &amp; heritage</b><span>Timber-framed masonry, 19th-century palace</span></button><button class="area" data-f="retrofit" aria-pressed="false"><b>Seismic retrofit</b><span>ECC overlays, steel jacketing, steel plates</span></button><button class="area" data-f="vibration" aria-pressed="false"><b>Vibration &amp; low-carbon materials</b><span>Textile-reinforced earth, metamaterials</span></button><button class="area" data-f="twins" aria-pressed="false"><b>Digital twins</b><span>Hidden damage and prestress loss</span></button><button class="area" data-f="hazard" aria-pressed="false"><b>Seismic hazard &amp; preparedness</b><span>Ground motion, Bhuj at 25 years</span></button></div>
@@ -115,7 +115,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 .partners span{border:1px solid var(--line);padding:6px 12px;font-size:14px}
 @media(max-width:760px){.about{grid-template-columns:1fr}}
 </style>
-<section id="about" class="band"><div class="wrap about">
+<section id="about" data-page="about" class="band"><div class="wrap about">
 <div><h2>About</h2>
 <p>Every structure faces earthquakes, wind, floods, heavy loads and ageing over its lifetime. With limited funds, the hard questions are always the same: should we repair or replace, and which structure first? Answering them often means looking in a new way at a structure that has stood for decades.</p>
 <p>For more than eight years I have worked on industry- and government-funded projects on bridges, buildings and heritage structures. My research tests structures at full scale, from prestressed concrete bridge girders to shake-table tests of timber-masonry houses, and turns the results into design guidelines, retrofit solutions and digital twins. This work has informed bridge design and rehabilitation practice in India.</p>
@@ -158,7 +158,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 .pics figure:only-child{grid-column:1/-1}
 @media(max-width:760px){.stage{grid-template-columns:1fr}}
 </style>
-<section id="research" class="band"><div class="wrap">
+<section id="research" data-page="research" class="band"><div class="wrap">
 <h2>Research projects</h2>
 <div class="goal"><b>Safer Infrastructure Built for the Future</b><span class="mut">Newest first</span></div>
 <div class="filters" id="filters"><button data-f="all" aria-pressed="true">All projects</button><button data-f="bridges" aria-pressed="false">Bridges &amp; prestressed concrete</button><button data-f="steel" aria-pressed="false">Steel structures &amp; energy dissipation</button><button data-f="masonry" aria-pressed="false">Masonry &amp; heritage</button><button data-f="retrofit" aria-pressed="false">Seismic retrofit</button><button data-f="vibration" aria-pressed="false">Vibration &amp; low-carbon materials</button><button data-f="twins" aria-pressed="false">Digital twins</button><button data-f="hazard" aria-pressed="false">Seismic hazard &amp; preparedness</button></div>
@@ -232,7 +232,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 .lb p{color:#fff;margin:0;font-size:15px;text-align:center}
 .lb button{position:absolute;top:12px;right:16px;font:inherit;font-size:28px;background:none;border:0;color:#fff;cursor:pointer;min-width:44px;min-height:44px}
 </style>
-<section id="news" class="band alt"><div class="wrap">
+<section id="news" data-page="highlights" class="band alt"><div class="wrap">
 <h2>Recent highlights</h2>
 <div class="hls">
 <article class="hl"><img src="g_award.jpg" alt="Receiving the EAEE Young Researchers Award, ECEE 2026" loading="lazy"><div><div class="sm" style="color:var(--red);font-weight:600">September 2026 · Berlin</div><h3 style="margin:.2em 0">EAEE Young Researchers Award</h3><p class="mut sm" style="margin:0">At the 18th European Conference on Earthquake Engineering, where I presented three papers: aluminium shear dampers, ECC retrofit of Dhajji-Dewari masonry, and India’s progress since Bhuj 2001.</p><div class="thumbs"><img src="g_ecee_ecc.jpg" alt="Presenting the ECC paper" loading="lazy"><img src="g_ecee_tmf.jpg" alt="Presenting the TMF paper" loading="lazy"></div></div></article><article class="hl"><img src="g_ncee_chair.jpg" alt="Chairing a session at 13NCEE" loading="lazy"><div><div class="sm" style="color:var(--blue);font-weight:600">July 2026 · Portland, USA</div><h3 style="margin:.2em 0">13th U.S. National Conference on Earthquake Engineering</h3><p class="mut sm" style="margin:0">Presented two papers, chaired the session on seismic performance and retrofit of masonry and RC structures, and judged the EERI Seismic Design Competition. Also visited the Large Wave Flume at Oregon State University.</p><div class="thumbs"><img src="n_group.jpg" alt="With the IIT Kanpur group at 13NCEE" loading="lazy"><img src="n_bruneau.jpg" alt="With Prof. Michel Bruneau" loading="lazy"><img src="n_baker.jpg" alt="With Prof. Jack Baker" loading="lazy"><img src="g_osu_flume.jpg" alt="At the Large Wave Flume, Oregon State University" loading="lazy"></div></div></article><article class="hl"><img src="w_talk.jpg" alt="Presenting at WCEE 2024 Milan" loading="lazy"><div><div class="sm" style="color:var(--blue);font-weight:600">July 2024 · Milan, Italy</div><h3 style="margin:.2em 0">18th World Conference on Earthquake Engineering</h3><p class="mut sm" style="margin:0">Presented work on shear vulnerability of pretensioned girders under vertical ground motion and passive control of step-back structures with aluminium dampers.</p><div class="thumbs"><img src="w_podium.jpg" alt="At the WCEE 2024 podium" loading="lazy"><img src="w_habib.jpg" alt="With Ashraf Habibullah, founder of CSI" loading="lazy"><img src="w_csi.jpg" alt="At the CSI event, CityLife Milan" loading="lazy"></div></div></article><article class="hl"><img src="g_tum.jpg" alt="At the TUM Institute for Advanced Study" loading="lazy"><div><div class="sm" style="color:var(--blue);font-weight:600">5–7 October 2026 · TU Munich</div><h3 style="margin:.2em 0">Computational Simulation Lab Workshop</h3><p class="mut sm" style="margin:0">Institute for Advanced Study workshop on AI, reduced-order models and digital twins in structural engineering.</p><div class="thumbs"><img src="g_csl.jpg" alt="Computational Simulation Lab Workshop session, TUM IAS" loading="lazy"><img src="g_tum2.jpg" alt="At the TUM research campus, Garching" loading="lazy"></div></div></article><article class="hl"><img src="g_sciencecenter.jpg" alt="Giving a talk at the TU Wien Science Center" loading="lazy"><div><div class="sm" style="color:var(--blue);font-weight:600">2026 · TU Wien</div><h3 style="margin:.2em 0">Science Center talk</h3><p class="mut sm" style="margin:0">Interdisciplinary talk on why low-carbon materials must also deliver strength and serviceability to be trusted in real buildings.</p></div></article><article class="hl"><img src="c_cap.jpg" alt="At the IIT Kanpur convocation" loading="lazy"><div><div class="sm" style="color:var(--blue);font-weight:600">23 June 2025 · IIT Kanpur</div><h3 style="margin:.2em 0">PhD conferred at the 58th Convocation</h3><p class="mut sm" style="margin:0">Received the PhD in Civil Engineering; the celebrations were featured in the Kanpur press.</p><div class="thumbs"><img src="c_degree.jpg" alt="Receiving the PhD degree, Department of Civil Engineering" loading="lazy"><img src="g_convocation.jpg" alt="58th Convocation" loading="lazy"><img src="c_press.jpg" alt="Featured in Dainik Jagran i-next, 25 June 2025" loading="lazy"><img src="c_dance.jpg" alt="Convocation celebrations in the press" loading="lazy"></div></div></article>
@@ -247,7 +247,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 .tip{position:absolute;pointer-events:none;background:var(--blue);color:#fff;font-size:13px;padding:6px 10px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-130%);opacity:0;transition:opacity .15s}
 @media (prefers-reduced-motion:no-preference){.arc{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 2.2s ease forwards}@keyframes draw{to{stroke-dashoffset:0}}}
 </style>
-<section id="footprint" class="band"><div class="wrap">
+<section id="footprint" data-page="highlights" class="band"><div class="wrap">
 <h2>Research footprint</h2>
 <p class="mut" style="max-width:70ch;margin-top:0">From India outward: laboratories and conferences across Europe to the west and North America to the east. Hover over a point to see what took me there.</p>
 <div class="mapwrap"><div id="map" aria-label="World map of places connected to my research"><div class="tip" id="tip"></div></div>
@@ -287,7 +287,7 @@ fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then
 .tl ul{margin:6px 0 0;padding-left:1.1em;font-size:16px}
 @media(max-width:600px){.tl li{grid-template-columns:1fr;gap:2px}}
 </style>
-<section id="experience" class="band alt"><div class="wrap">
+<section id="experience" data-page="experience" class="band alt"><div class="wrap">
 <div class="cols" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">
 <div><h2>Research experience</h2>
 <ol class="tl">
@@ -329,7 +329,7 @@ fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then
 </style>
 
 
-<section id="publications" class="band"><div class="wrap">
+<section id="publications" data-page="publications" class="band"><div class="wrap">
 <h2>Publications</h2>
 <style>.pubf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin:6px 0 28px}
 .pub-f{display:block;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--blue);padding:18px 20px}
@@ -343,7 +343,7 @@ fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then
 <ol class="pubs" id="plist"></ol>
 </div></section>
 
-<section id="teaching" class="band alt"><div class="wrap">
+<section id="teaching" data-page="teaching" class="band alt"><div class="wrap">
 <h2>Teaching &amp; mentoring</h2>
 <div class="cols">
 <div><h3>Teaching assistant · IIT Kanpur, 2017–22</h3><ul class="list">
@@ -366,7 +366,7 @@ fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then
 <li><span>Deccan Herald, 2 Feb 2026</span>Op-ed: “25 years after Bhuj, the seismic safety lesson is unfinished”</li></ul></div>
 </div></div></section>
 
-<section id="sports" class="band alt"><div class="wrap">
+<section id="sports" data-page="leadership" class="band alt"><div class="wrap">
 <h2>Leadership &amp; sports</h2>
 <div class="stage" style="grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)"><div>
 <p>Athletics was my balance to a heavy laboratory workload during the PhD, and a team I was proud to lead.</p>
@@ -379,12 +379,12 @@ fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then
 <li><span>2021–22</span>Gymkhana All-Rounder Award</li></ul></div>
 <div class="pics"><figure class="wide"><img src="s_contingent.jpg" alt="Leading the IIT Kanpur contingent at the Inter-IIT Sports Meet" loading="lazy"><figcaption>Leading the IIT Kanpur contingent, Inter-IIT Sports Meet</figcaption></figure><figure><img src="s_team.jpg" alt="IIT Kanpur athletics team" loading="lazy"><figcaption>IIT Kanpur athletics team</figcaption></figure><figure><img src="s_udghosh.jpg" alt="Receiving a medal at Udghosh" loading="lazy"><figcaption>Medal at Udghosh</figcaption></figure></div></div>
 </div></section>
-<section id="awards" class="band"><div class="wrap">
+<section id="awards" data-page="awards" class="band"><div class="wrap">
 <h2>Awards &amp; fellowships</h2>
 <div class="cols" id="awardlist"></div>
 </div></section>
 
-<section id="skills" class="band alt"><div class="wrap">
+<section id="skills" data-page="awards" class="band alt"><div class="wrap">
 <h2>Skills</h2>
 <div class="cols">
 <div><h3>Experimental</h3><ul class="list">
@@ -402,7 +402,7 @@ fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then
 <li><span>Memberships</span>EERI, PCI, ASCE, ACI, NICEE, IStructE (Graduate), IGS Delhi Chapter</li></ul></div>
 </div></div></section>
 
-<section id="service" class="band"><div class="wrap">
+<section id="service" data-page="leadership" class="band"><div class="wrap">
 <h2>Service &amp; leadership</h2>
 <div class="cols">
 <div><h3>Professional service</h3><ul class="list">
@@ -417,6 +417,22 @@ fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then
 <li><span>Athletics</span>Medals in 400 m, 800 m, 1500 m and 5K at regional and national meets</li></ul></div>
 </div></div></section>
 
+<style>[data-page][hidden]{display:none!important}.pagenav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:28px 0 8px}.pagenav a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid var(--blue);border-radius:999px;color:var(--blue);text-decoration:none;font-size:15px;font-weight:500}.pagenav a:hover{background:#eef2f7}</style>
+<div class="wrap pagenav" id="pagenav"></div>
+<script>{
+const order=["home","about","research","experience","highlights","publications","teaching","leadership","awards"];
+const names={home:"Home",about:"About",research:"Research",experience:"Experience",highlights:"Highlights",publications:"Publications",teaching:"Teaching",leadership:"Leadership",awards:"Awards"};
+const els=[...document.querySelectorAll("[data-page]")],links=[...document.querySelectorAll("nav .scroll a")],pn=document.getElementById("pagenav");
+function pageOf(h){if(order.includes(h))return h;const e=document.getElementById(h);return e&&e.dataset.page?e.dataset.page:null}
+function show(){let h=location.hash.slice(1)||"home";
+ if(h==="contact"){document.getElementById("contact").scrollIntoView({behavior:"smooth"});links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#contact"));return}
+ const p=pageOf(h)||"home";els.forEach(e=>e.hidden=e.dataset.page!==p);
+ links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+p));
+ const i=order.indexOf(p),pr=order[i-1],nx=order[i+1];
+ pn.innerHTML=(pr?`<a href="#${pr}">← ${names[pr]}</a>`:"<span></span>")+(nx?`<a href="#${nx}">${names[nx]} →</a>`:"");
+ if(order.includes(h))window.scrollTo(0,0);else{const e=document.getElementById(h);e&&e.scrollIntoView()}}
+addEventListener("hashchange",show);show();
+}</script>
 <style>
 footer{background:var(--blue);padding:clamp(28px,4vw,56px) 0}
 footer,footer h2,footer a{color:#fff}
@@ -485,8 +501,7 @@ const fb=document.querySelectorAll('#filters button'),ab=document.querySelectorA
 function filt(f){items.forEach(li=>li.hidden=!(f=='all'||li.dataset.t.split(' ').includes(f)));
  fb.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f==f));ab.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f==f))}
 fb.forEach(b=>b.addEventListener('click',()=>filt(b.dataset.f)));
-ab.forEach(b=>b.addEventListener('click',()=>{filt(b.dataset.f);document.getElementById('research').scrollIntoView()}));
-const nl=[...document.querySelectorAll("nav .scroll a")];const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){nl.forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+e.target.id))}}),{rootMargin:"-45% 0px -50% 0px"});document.querySelectorAll("section[id],footer[id]").forEach(x=>io.observe(x));
+ab.forEach(b=>b.addEventListener('click',()=>{filt(b.dataset.f);location.hash='#research'}));
 const lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');
 document.addEventListener('click',e=>{const t=e.target;if(t.tagName=='IMG'&&t.closest('.pics,.hl,.thumbs')){li.src=t.src;li.alt=t.alt;lp.textContent=t.alt;lb.classList.add('on')}});
 lb.addEventListener('click',e=>{if(e.target!==li)lb.classList.remove('on')});
