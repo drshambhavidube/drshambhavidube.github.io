@@ -66,23 +66,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 <div class="stats"><div><b>5</b>journal articles</div><div><b>14</b>conference papers</div><div><b>8+</b>years of funded research</div></div>
 <div class="btns"><a class="btn p" href="#publications">Publications</a><a class="btn" href="#contact">Contact</a><a class="btn" href="https://www.linkedin.com/in/shambhavidube">LinkedIn</a></div>
 </div>
-<figure class="plate" aria-label="Diagram of a prestressed girder under load, labelled with research themes">
-<svg viewBox="0 0 500 400" role="img">
-<g stroke="var(--line)"><path d="M0 100H500M0 200H500M0 300H500M125 0V400M250 0V400M375 0V400"/></g>
-<g fill="var(--red)"><path d="M250 92 l-10 -22 h20z"/><rect x="248" y="40" width="4" height="32"/></g>
-<text x="262" y="56" font-family="Literata,serif" font-size="14" fill="var(--red)">P</text>
-<rect x="60" y="100" width="380" height="54" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/>
-<rect x="60" y="100" width="380" height="12" fill="var(--soft)" stroke="var(--ink)" stroke-width="1"/>
-<g stroke="var(--blue)" stroke-width="2.5"><path d="M64 142H436"/><path d="M64 148H160" stroke-dasharray="5 4"/><path d="M340 148H436" stroke-dasharray="5 4"/></g>
-<g stroke="var(--red)" stroke-width="1.6" fill="none"><path d="M120 154 l10 -14 l-4 -10 l10 -14"/><path d="M150 154 l8 -16 l-2 -10 l8 -12"/><path d="M360 154 l-10 -14 l4 -10 l-10 -14"/></g>
-<g fill="var(--ink)"><path d="M60 154 l-12 20 h24z"/><circle cx="440" cy="166" r="11" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M425 178H455" stroke="var(--ink)" stroke-width="2"/></g>
-<g stroke="var(--mut)" stroke-width="1" fill="none"><path d="M140 125 L90 230"/><path d="M250 146 L250 230"/><path d="M400 145 L410 230"/></g>
-<g font-family="Literata,serif" font-size="14" fill="var(--ink)" text-anchor="middle">
-<text x="90" y="250">Shear &amp; fracture</text><text x="250" y="250">Debonded strands</text><text x="410" y="250">Retrofit</text></g>
-<g stroke="var(--ink)" stroke-width="1.5" fill="none" opacity=".7"><path d="M40 330 q30 -30 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0"/></g>
-<text x="250" y="375" font-family="Literata,serif" font-size="14" fill="var(--mut)" text-anchor="middle">Structural dynamics &amp; earthquake loading</text>
-</svg>
-</figure>
+<figure class="plate" style="aspect-ratio:4/5;max-width:440px;justify-self:center;width:100%"><img src="g_portrait.jpg" alt="Portrait of Dr. Shambhavi Dube" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block"></figure>
 </header>
 
 <style>
@@ -147,7 +131,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 <li class="stage now"><div><div class="when">2026 · TU Wien · Project lead</div><h3>DYNACLAY: vibration of low-carbon earth</h3>
 <p>A €27,000 pilot project I lead across three TU Wien institutes (Mechanics &amp; Structural Dynamics, Structural Concrete, Building Physics) on the dynamics and vibration control of textile-reinforced earth for floors and walls.</p>
 <p class="meta">Experimental modal analysis with laser vibrometry and accelerometers; sustainable metamaterials for vibration control.</p></div>
-<div class="pics"><figure><img src="p_lab.jpg" alt="Shambhavi Dube with a laser vibrometer test setup"><figcaption>Laser vibrometer test setup</figcaption></figure><figure><img src="p_panel.jpg" alt="Textile-reinforced earth panel being prepared"><figcaption>Textile-reinforced earth panel</figcaption></figure><figure><img src="p_mode1.jpg" alt="Measured vibration mode shape of the panel"><figcaption>Measured mode shape</figcaption></figure><figure><img src="p_mode3.jpg" alt="Higher vibration mode shape of the panel"><figcaption>Higher mode</figcaption></figure></div></li>
+<div class="pics"><figure><img src="p_lab.jpg" alt="Shambhavi Dube with a laser vibrometer test setup"><figcaption>Laser vibrometer test setup</figcaption></figure><figure><img src="p_panel.jpg" alt="Textile-reinforced earth panel being prepared"><figcaption>Casting a textile-reinforced earth panel</figcaption></figure><figure><img src="p_mode1.jpg" alt="Measured vibration mode shape of the panel"><figcaption>Measured mode shape</figcaption></figure><figure><img src="g_team.jpg" alt="DYNACLAY team casting an earth panel in the lab"><figcaption>DYNACLAY team at work</figcaption></figure></div></li>
 <li class="stage"><div><div class="when">2025–2026 · IIT Kanpur · Postdoc</div><h3>Seismic retrofit of timber-framed masonry</h3>
 <p>Shake-table tests on a full-scale traditional timber-framed (Dhajji-Dewari) masonry house, before and after strengthening with Engineered Cementitious Composites (ECC). Also energy-dissipating aluminium shear dampers for industrial truss moment frames.</p></div>
 <div class="pics"><figure><img src="house1.jpg" alt="Timber-framed masonry house on the shake table"><figcaption>House on the shake table</figcaption></figure><figure><img src="house2.jpg" alt="Same house strengthened with ECC overlay"><figcaption>Retrofitted with ECC</figcaption></figure></div></li>
@@ -202,13 +186,16 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 .pubs .id{color:var(--red);font-weight:600}.pubs em{color:var(--mut)}.pubs b{font-weight:600}
 .pubs .tag{display:inline-block;font-size:13px;color:var(--blue);margin-left:6px}
 </style>
+<style>
+.hls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+.hl{border:1px solid var(--line);background:var(--bg);display:flex;flex-direction:column}
+.hl img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.hl>div{padding:16px 18px 20px}
+</style>
 <section id="news" class="band"><div class="wrap">
 <h2>Recent highlights</h2>
-<div class="cols">
-<div style="border-top:3px solid var(--red);padding-top:14px"><div class="sm" style="color:var(--red);font-weight:600">2026 · Berlin</div><h3 style="margin:.2em 0">EAEE Young Researchers Award</h3><p class="mut sm" style="margin:0">At the 18th European Conference on Earthquake Engineering, where I presented three papers on aluminium shear dampers, ECC retrofit of Dhajji-Dewari masonry, and India's progress since Bhuj 2001.</p></div>
-<div style="border-top:3px solid var(--blue);padding-top:14px"><div class="sm" style="color:var(--blue);font-weight:600">July 2026 · Portland, USA</div><h3 style="margin:.2em 0">13th U.S. National Conference on Earthquake Engineering</h3><p class="mut sm" style="margin:0">Presented two papers, chaired the session on seismic retrofit of masonry and RC structures, and judged the EERI Seismic Design Competition.</p></div>
-<div style="border-top:3px solid var(--blue);padding-top:14px"><div class="sm" style="color:var(--blue);font-weight:600">2026 · TU Munich</div><h3 style="margin:.2em 0">Computational Simulation Lab Workshop</h3><p class="mut sm" style="margin:0">Institute for Advanced Study workshop on AI, reduced-order models and digital twins in structural engineering.</p></div>
-<div style="border-top:3px solid var(--blue);padding-top:14px"><div class="sm" style="color:var(--blue);font-weight:600">2026 · TU Wien</div><h3 style="margin:.2em 0">Science Center talk</h3><p class="mut sm" style="margin:0">Interdisciplinary talk on why low-carbon materials must also deliver strength and serviceability to be trusted in real buildings.</p></div>
+<div class="hls">
+<article class="hl"><img src="g_berlin.jpg" alt="With colleagues and Prof. Durgesh Rai in Berlin during ECEE 2026"><div><div class="sm" style="color:var(--red);font-weight:600">2026 · Berlin</div><h3 style="margin:.2em 0">EAEE Young Researchers Award</h3><p class="mut sm" style="margin:0">At the 18th European Conference on Earthquake Engineering, where I presented three papers on aluminium shear dampers, ECC retrofit of Dhajji-Dewari masonry, and India’s progress since the 2001 Bhuj earthquake.</p></div></article><article class="hl"><img src="g_ncee_chair.jpg" alt="Shambhavi Dube chairing a session at 13NCEE"><div><div class="sm" style="color:var(--blue);font-weight:600">July 2026 · Portland, USA</div><h3 style="margin:.2em 0">Session Chair, 13th U.S. National Conference on Earthquake Engineering</h3><p class="mut sm" style="margin:0">Presented two papers, chaired the session on seismic performance and retrofit of masonry and RC structures, and judged the EERI Seismic Design Competition.</p></div></article><article class="hl"><img src="g_osu_flume.jpg" alt="At the Large Wave Flume, Oregon State University"><div><div class="sm" style="color:var(--blue);font-weight:600">July 2026 · Corvallis, USA</div><h3 style="margin:.2em 0">EERI field tour, Oregon State University</h3><p class="mut sm" style="margin:0">Visited the O.H. Hinsdale Wave Research Laboratory and the post-tensioned CLT rocking walls of Peavy Hall.</p></div></article><article class="hl"><img src="g_tum.jpg" alt="At the TUM Institute for Advanced Study"><div><div class="sm" style="color:var(--blue);font-weight:600">2026 · TU Munich</div><h3 style="margin:.2em 0">Computational Simulation Lab Workshop</h3><p class="mut sm" style="margin:0">Institute for Advanced Study workshop on AI, reduced-order models and digital twins in structural engineering.</p></div></article><article class="hl"><img src="g_sciencecenter.jpg" alt="Giving a talk at the TU Wien Science Center"><div><div class="sm" style="color:var(--blue);font-weight:600">2026 · TU Wien</div><h3 style="margin:.2em 0">Science Center talk</h3><p class="mut sm" style="margin:0">Interdisciplinary talk on why low-carbon materials must also deliver strength and serviceability to be trusted in real buildings.</p></div></article><article class="hl"><img src="g_convocation.jpg" alt="At the 58th Convocation of IIT Kanpur"><div><div class="sm" style="color:var(--blue);font-weight:600">June 2025 · IIT Kanpur</div><h3 style="margin:.2em 0">PhD conferred</h3><p class="mut sm" style="margin:0">Graduated at the 58th Convocation of IIT Kanpur, 23 June 2025.</p></div></article>
 </div></div></section>
 
 <section id="publications" class="band"><div class="wrap">
@@ -230,7 +217,8 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 <div><h3>Teaching assistant · IIIT Hyderabad, 2015–17</h3><ul class="list">
 <li><span>NPTEL, Ministry of Education · Postgraduate</span>Structural Dynamics</li>
 <li><span>Undergraduate</span>Soil Mechanics</li></ul>
-<h3 style="margin-top:28px">Mentoring &amp; outreach</h3><ul class="list">
+<figure style="margin:28px 0 0"><img src="g_school.jpg" alt="School students and judges at the NICEE earthquake safety speech competition, IIT Kanpur" style="width:100%;aspect-ratio:3/2;object-fit:cover;display:block;border:1px solid var(--line)"><figcaption class="mut" style="font-size:13px;padding-top:4px">Judging the NICEE school competition on earthquake safety, IIT Kanpur</figcaption></figure>
+<h3 style="margin-top:20px">Mentoring &amp; outreach</h3><ul class="list">
 <li><span>Counselling Service, IIT Kanpur, 2018–20</span>Student guide and academic mentor for first-year postgraduates</li>
 <li><span>NICEE, IIT Kanpur, 2025 &amp; 2026</span>Judge, school speech competition on earthquake safety</li>
 <li><span>Orientation 2021–22</span>Invited talk on social responsibility</li>
