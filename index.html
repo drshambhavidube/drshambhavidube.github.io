@@ -13,8 +13,7 @@
    PICTURE: prestressed girder under load, with leader lines to research themes
    COLOUR/TYPE: white, ink, carmine + prussian; Literata
    LAYOUT: hero + plate, then column grids per section */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#e7e9ee);--mut:light-dark(#555b66,#9aa1ad);--red:light-dark(#c1121f,#ef5560);--blue:light-dark(#0b4f8a,#6aa8e6);--line:light-dark(#e3e5ea,#252a33);--soft:light-dark(#f4f6f9,#161a21)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fff;--ink:#1a2332;--mut:#5a6473;--red:#7a1f2b;--blue:#1f3a5f;--line:#e2e6ec;--soft:#f5f7fa}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,serif;overflow-x:clip}
 h1,h2,h3{font-weight:600;line-height:1.15;text-wrap:balance;margin:0 0 .5em}
@@ -33,12 +32,12 @@ h2{font-size:clamp(26px,3vw,34px)}h3{font-size:19px}a{color:var(--blue)}a:focus-
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:5;background:var(--blue);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
-nav b{font-weight:600;white-space:nowrap}
+nav b{font-weight:600;white-space:nowrap;color:#fff}
 nav .scroll{display:flex;gap:18px;margin-left:auto;font-size:15px}
-nav .scroll a{color:var(--ink);text-decoration:none;padding:10px 2px}
-nav .scroll a:hover{color:var(--red)}
+nav .scroll a{color:#e6ecf4;text-decoration:none;padding:10px 2px}
+nav .scroll a:hover{color:#fff;text-decoration:underline}
 @media(max-width:900px){nav b{display:none}nav .scroll{margin-left:0}}
 </style>
 <nav><div class="wrap"><b>Dr. Shambhavi Dube</b><div class="scroll">
@@ -51,7 +50,7 @@ nav .scroll a:hover{color:var(--red)}
 .role{font-size:19px;color:var(--mut);margin:0 0 18px}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-size:15px}
-.btn.p{background:var(--red);border-color:var(--red);color:#fff}
+.btn.p{background:var(--blue);border-color:var(--blue);color:#fff}
 .stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:24px}
 .stats div{font-size:14px;color:var(--mut)}.stats b{display:block;font-size:30px;color:var(--ink);line-height:1.1}
 .plate{position:relative;aspect-ratio:5/4;background:var(--soft);border:1px solid var(--line);margin:0}
@@ -193,8 +192,8 @@ nav .scroll a:hover{color:var(--red)}
 </div></div></section>
 
 <style>
-footer{background:var(--ink);color:var(--bg);padding:clamp(28px,4vw,56px) 0}
-footer h2{color:var(--bg)}footer a{color:var(--bg)}
+footer{background:var(--blue);padding:clamp(28px,4vw,56px) 0}
+footer,footer h2,footer a{color:#fff}
 footer .cols{font-size:16px}footer span{display:block;opacity:.7;font-size:13px}
 </style>
 <footer id="contact"><div class="wrap">
@@ -232,11 +231,6 @@ const pubs=[
 ["j","J3",`Vaishanav, P., ${D}, Rai, D. C. (2026). Collapse mechanism of a bridge-size RC box culvert following scour-induced loss of soil support. <em>ASCE J. Performance of Constructed Facilities</em> (forthcoming).`,"https://doi.org/10.1061/JPCFEV.CFENG-5596"],
 ["j","J4",`${D}, Rai, D. C. (2026). Controlling shear behavior of strand debonded pretensioned bridge girders: An experimental study for Indian highway design practice. <em>The Indian Concrete Journal</em>, 100(3), 1–10.`,""],
 ["j","J5",`${D}, Rai, D. C. (2026). The Mw 7.7 Bhuj earthquake at 25 years: what has changed in India’s earthquake preparedness, and what has not. <em>Current Science</em>, 130(8).`,"https://www.currentscience.ac.in/Volumes/130/08/0689.pdf"],
-["r","J6",`Raj, A., ${D}, Rai, D. C. A reliability-based framework for calibrating load rating and strengthening factors for existing highway bridges. <em>ASCE J. Bridge Engineering</em>.`,""],
-["r","J7",`${D}, Rai, D. C. Shear fracture analysis and strengthening of pretensioned concrete girders with partial strand debonding. <em>Structural Concrete</em>.`,""],
-["r","J8",`Kumar, K., ${D}, Rai, D. C. Dual-phase performance of intermediate cross bracings and lean-on systems in skewed and non-skewed steel composite bridges. <em>ASCE J. Bridge Engineering</em>.`,""],
-["r","J9",`Kumar, K., ${D}, Rai, D. C. Effectiveness of intermediate cross girders for load distribution and torsional control in skewed and non-skewed RC girder bridges. <em>Structures</em>.`,""],
-["r","J10",`${D}, Rai, D. C. Dynamic response of timber-framed masonry structures strengthened with engineered cementitious composites under shake table excitation. <em>Earthquake Spectra</em>.`,""],
 ["c","C1",`${D}, Rai, D. C. (2026). Optimizing seismic response of truss moment frames using aluminum shear dampers. <em>13NCEE</em>, Portland, USA.`,""],
 ["c","C2",`${D}, Rai, D. C. (2026). Shear vulnerability in debonded PSC bridge girders under vertical ground motion. <em>13NCEE</em>, Portland, USA.`,""],
 ["c","C3",`${D}, Rai, D. C. (2026). Enhancing seismic resilience of truss moment frames using ductile energy-dissipating braces. <em>18th ECEE</em>, Berlin.`,""],
@@ -252,7 +246,7 @@ const pubs=[
 ["c","C13",`${D}, Thakkar, N., Rai, D. C. (2023). Unseating of bridge decks: codal provisions and fragility analysis. <em>BEI 2023</em>, Rome.`,""],
 ["c","C14",`Rai, D. C., ${D} (2020). Influence of excessive debonding on behaviour of pre-tensioned girders. <em>Istanbul Bridge Conference 2020</em>.`,""],
 ["b","B1",`Satyam, N., ${D}, Banerjee, R., et al. (2018). Determination of anelastic attenuation factor (Q) and decay factor (K) from ground motion records of the intra-plate region. In <em>Geotechnics for Natural and Engineered Sustainable Technologies</em>, Springer, 353–370.`,"https://doi.org/10.1007/978-981-10-7721-0"]];
-const kinds=[["all","All"],["j","Journal articles"],["r","Under review"],["c","Conference papers"],["b","Book chapter"]];
+const kinds=[["all","All"],["j","Journal articles"],["c","Conference papers"],["b","Book chapter"]];
 const tabs=document.getElementById('ptabs'),list=document.getElementById('plist');
 function show(k){list.innerHTML=pubs.filter(p=>k=="all"||p[0]==k).map(p=>`<li><span class="id">${p[1]}</span><div>${p[2]}${p[0]=="r"?'<span class="tag">Under review</span>':''}${p[3]?` <a href="${p[3]}">Link</a>`:''}</div></li>`).join('');
  tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==k))}
