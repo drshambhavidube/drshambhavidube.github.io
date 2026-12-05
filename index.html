@@ -41,9 +41,8 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 @media(max-width:900px){nav b{display:none}nav .scroll{margin-left:0}}
 </style>
 <nav><div class="wrap"><b>Dr. Shambhavi Dube</b><div class="scroll">
-<a href="#about">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#news">Highlights</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#awards">Awards</a><a href="#skills">Skills</a><a href="#service">Service</a><a href="#contact">Contact</a>
+<a href="#about">About</a><a href="#range">Areas</a><a href="#research">Projects</a><a href="#experience">Experience</a><a href="#news">Highlights</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#awards">Awards</a><a href="#skills">Skills</a><a href="#service">Service</a><a href="#contact">Contact</a>
 </div></div></nav>
-
 <style>
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(32px,5vw,64px) 0}
 .hero h1{font-size:clamp(36px,5vw,52px);line-height:1.05;margin-bottom:.3em}
@@ -63,12 +62,22 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 <p style="color:var(--red);font-weight:600;margin:0 0 6px">Safer Infrastructure Built for the Future</p>
 <p class="role">Structural Engineer · Postdoctoral Fellow, TU Wien · PhD, IIT Kanpur</p>
 <p>I help infrastructure owners, engineers and decision-makers understand how safe their bridges and buildings really are, and how to keep them safe for longer with a lower carbon footprint. My work combines full-scale laboratory testing, field data and nonlinear finite element modelling.</p>
-<div class="stats"><div><b>5</b>journal articles</div><div><b>14</b>conference papers</div><div><b>8+</b>years of funded research</div></div>
+<div class="stats"><div><b>5</b>journal articles</div><div><b>14</b>conference papers</div><div><b>9</b>research projects</div><div><b>8+</b>years of funded research</div></div>
 <div class="btns"><a class="btn p" href="#publications">Publications</a><a class="btn" href="#contact">Contact</a><a class="btn" href="https://www.linkedin.com/in/shambhavidube">LinkedIn</a></div>
 </div>
 <figure class="plate" style="aspect-ratio:4/5;max-width:440px;justify-self:center;width:100%"><img src="g_portrait.jpg" alt="Portrait of Dr. Shambhavi Dube" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block"></figure>
 </header>
-
+<style>
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:10px;margin-top:8px}
+.area{font:inherit;text-align:left;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--blue);padding:14px 14px 16px;cursor:pointer;min-height:44px;color:var(--ink)}
+.area b{display:block;font-size:16px;line-height:1.25;margin-bottom:4px}.area span{font-size:13px;color:var(--mut)}
+.area:hover,.area[aria-pressed=true]{border-top-color:var(--red);background:var(--soft)}
+</style>
+<section id="range" class="band alt"><div class="wrap">
+<h2>Range of work</h2>
+<p class="mut" style="max-width:70ch;margin-top:0">From steel frames to prestressed bridges, historic masonry and low-carbon earth: one thread of testing, modelling and retrofit. Choose an area to see its projects.</p>
+<div class="areas"><button class="area" data-f="bridges" aria-pressed="false"><b>Bridges &amp; prestressed concrete</b><span>PSC girders, debonding, load testing</span></button><button class="area" data-f="steel" aria-pressed="false"><b>Steel structures &amp; energy dissipation</b><span>Truss moment frames, aluminium shear dampers</span></button><button class="area" data-f="masonry" aria-pressed="false"><b>Masonry &amp; heritage</b><span>Timber-framed masonry, 19th-century palace</span></button><button class="area" data-f="retrofit" aria-pressed="false"><b>Seismic retrofit</b><span>ECC overlays, steel jacketing, steel plates</span></button><button class="area" data-f="vibration" aria-pressed="false"><b>Vibration &amp; low-carbon materials</b><span>Textile-reinforced earth, metamaterials</span></button><button class="area" data-f="twins" aria-pressed="false"><b>Digital twins</b><span>Hidden damage and prestress loss</span></button><button class="area" data-f="hazard" aria-pressed="false"><b>Seismic hazard &amp; preparedness</b><span>Ground motion, Bhuj at 25 years</span></button></div>
+</div></section>
 <style>
 .about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
 .about p{margin:0 0 1em}
@@ -88,27 +97,31 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 </div></section>
 
 <style>
-.goal{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:24px}
+.goal{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:18px}
 .goal b{font-size:clamp(22px,2.6vw,30px);color:var(--blue);font-weight:600}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.filters button{font:inherit;font-size:14px;min-height:40px;padding:0 14px;background:var(--bg);border:1.5px solid var(--line);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
 .journey{list-style:none;padding:0;margin:0 0 40px;display:grid;gap:20px}
-.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(16px,3vw,36px);background:var(--bg);border:1px solid var(--line);padding:clamp(16px,2.5vw,28px)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(16px,3vw,36px);background:var(--bg);border:1px solid var(--line);padding:clamp(16px,2.5vw,28px)}
+.stage[hidden]{display:none}
 .stage .when{font-size:14px;font-weight:600;color:var(--blue)}.stage.now .when{color:var(--red)}
-.stage h3{font-size:21px;margin:.25em 0 .4em}.stage p{margin:0 0 .6em;font-size:16px}
-.stage .meta{font-size:14px;color:var(--mut)}
+.stage h3{font-size:21px;margin:.25em 0 .4em}.stage p{margin:0 0 .6em;font-size:16px}.stage .meta{font-size:14px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.chips span{font-size:12.5px;padding:2px 8px;background:var(--soft);border:1px solid var(--line);color:var(--blue)}
 .pics{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-content:start}
-.pics figure{margin:0}.pics img,.pics svg{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border:1px solid var(--line)}
+.pics figure{margin:0}.pics img,.pics svg{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border:1px solid var(--line);cursor:zoom-in}
+.pics svg{cursor:default}
 .pics figcaption{font-size:13px;color:var(--mut);padding-top:4px}
 .pics .wide{grid-column:1/-1}.pics .wide svg{aspect-ratio:400/260}
+.pics figure:only-child{grid-column:1/-1}
 @media(max-width:760px){.stage{grid-template-columns:1fr}}
 </style>
-<section id="research" class="band alt"><div class="wrap">
-<h2>Research</h2>
-<div class="goal"><b>Safer Infrastructure Built for the Future</b><span class="mut">One goal across every stage of my work</span></div>
-<ol class="journey">
-<li class="stage now"><div><div class="when">2027–2028 · TU Munich · Principal investigator</div><h3>Digital twins for ageing bridges</h3>
-<p>Laura Bassi Fellowship project: “Digital twins for detecting hidden damage and prestress loss in ageing bridges”, combining sensor data with high-fidelity models of prestressed concrete bridges.</p>
-<p class="meta">Host: Prof. Roland Wüchner, Chair of Structural Analysis</p></div>
-<div class="pics"><figure class="wide"><svg viewBox="0 0 400 260" role="img" aria-label="Illustration of a bridge digital twin: a physical bridge with sensors linked to a virtual wireframe model">
+<section id="research" class="band"><div class="wrap">
+<h2>Research projects</h2>
+<div class="goal"><b>Safer Infrastructure Built for the Future</b><span class="mut">Newest first</span></div>
+<div class="filters" id="filters"><button data-f="all" aria-pressed="true">All projects</button><button data-f="bridges" aria-pressed="false">Bridges &amp; prestressed concrete</button><button data-f="steel" aria-pressed="false">Steel structures &amp; energy dissipation</button><button data-f="masonry" aria-pressed="false">Masonry &amp; heritage</button><button data-f="retrofit" aria-pressed="false">Seismic retrofit</button><button data-f="vibration" aria-pressed="false">Vibration &amp; low-carbon materials</button><button data-f="twins" aria-pressed="false">Digital twins</button><button data-f="hazard" aria-pressed="false">Seismic hazard &amp; preparedness</button></div>
+<ol class="journey" id="projects">
+<li class="stage now" data-t="twins bridges"><div><div class="when">2027–2028 · TU Munich · Principal investigator</div><h3>Digital twins for ageing bridges</h3><div class="chips"><span>Digital twins</span><span>Bridges &amp; prestressed concrete</span></div><p>Laura Bassi Fellowship project: “Digital twins for detecting hidden damage and prestress loss in ageing bridges”, combining sensor data with high-fidelity models of prestressed concrete bridges so owners can see what inspection cannot.</p><p class="meta">Host: Prof. Roland Wüchner, Chair of Structural Analysis</p></div><div class="pics"><figure class="wide"><svg viewBox="0 0 400 260" role="img" aria-label="Illustration of a bridge digital twin: a physical bridge with sensors linked to a virtual wireframe model">
 <rect width="400" height="260" fill="#eef2f7"/>
 <g stroke="#1f3a5f" stroke-width="1" opacity=".55" fill="none" stroke-dasharray="3 3">
 <path d="M30 86 H370"/><path d="M30 100 H370"/>
@@ -128,31 +141,36 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 <text x="20" y="254" font-family="Literata,serif" font-size="13" fill="#1a2332" font-weight="600">Ageing bridge + sensors</text>
 <text x="380" y="254" font-family="Literata,serif" font-size="12" fill="#5a6473" text-anchor="end">hidden damage</text>
 </svg><figcaption>Concept: a virtual model updated from sensors to reveal hidden damage</figcaption></figure></div></li>
-<li class="stage now"><div><div class="when">2026 · TU Wien · Project lead</div><h3>DYNACLAY: vibration of low-carbon earth</h3>
-<p>A €27,000 pilot project I lead across three TU Wien institutes (Mechanics &amp; Structural Dynamics, Structural Concrete, Building Physics) on the dynamics and vibration control of textile-reinforced earth for floors and walls.</p>
-<p class="meta">Experimental modal analysis with laser vibrometry and accelerometers; sustainable metamaterials for vibration control.</p></div>
-<div class="pics"><figure><img src="p_lab.jpg" alt="Shambhavi Dube with a laser vibrometer test setup"><figcaption>Laser vibrometer test setup</figcaption></figure><figure><img src="p_panel.jpg" alt="Textile-reinforced earth panel being prepared"><figcaption>Casting a textile-reinforced earth panel</figcaption></figure><figure><img src="p_mode1.jpg" alt="Measured vibration mode shape of the panel"><figcaption>Measured mode shape</figcaption></figure><figure><img src="g_team.jpg" alt="DYNACLAY team casting an earth panel in the lab"><figcaption>DYNACLAY team at work</figcaption></figure></div></li>
-<li class="stage"><div><div class="when">2025–2026 · IIT Kanpur · Postdoc</div><h3>Seismic retrofit of timber-framed masonry</h3>
-<p>Shake-table tests on a full-scale traditional timber-framed (Dhajji-Dewari) masonry house, before and after strengthening with an Engineered Cementitious Composite (ECC) overlay. The ECC-strengthened house showed no brick fall-out up to 0.75 g and no visible cracking in the ECC.</p>
-<p class="meta">Presented at 18th ECEE, Berlin 2026; papers at NAMC 2027 and under review in <em>Earthquake Spectra</em>.</p></div>
-<div class="pics"><figure><img src="t_before.jpg" alt="Timber-framed brick masonry house before strengthening"><figcaption>Before: timber-framed brick masonry</figcaption></figure><figure><img src="t_after.jpg" alt="Same house after ECC overlay strengthening"><figcaption>After: ECC overlay</figcaption></figure><figure class="wide"><img src="g_ecee_ecc.jpg" alt="Presenting the ECC shake-table results at ECEE 2026" style="aspect-ratio:16/9"><figcaption>Presenting the results at ECEE 2026, Berlin</figcaption></figure></div></li>
-<li class="stage"><div><div class="when">2025–2026 · IIT Kanpur · Postdoc</div><h3>Aluminium shear dampers for truss moment frames</h3>
-<p>Truss moment frames are efficient for long-span industrial buildings, but their seismic performance suffers from uncontrolled yielding in primary members. I studied aluminium shear-yielding dampers (Al-SYDs) as lightweight, ductile and replaceable “fuses”, comparing a bare frame, central dampers and side dampers below the bottom chord, all designed by performance-based plastic design.</p>
-<p>The dampers substantially raised lateral strength and stabilised post-yield response, confining inelastic demand to the dampers while the main frame stayed elastic. Central dampers preserved stiffness; side dampers gave more ductility and easy replacement.</p>
-<p class="meta">13NCEE, Portland 2026 and 18th ECEE, Berlin 2026; also applied to an industrial steel structure retrofit.</p></div>
-<div class="pics"><figure class="wide"><img src="t_pushover.jpg" alt="Pushover curves and yield mechanisms for bare and damper-equipped truss moment frames" style="aspect-ratio:auto;object-fit:contain;background:#fff"><figcaption>Pushover response and where yielding occurs in each frame</figcaption></figure><figure class="wide"><img src="g_ecee_tmf.jpg" alt="Presenting the Al-SYD truss moment frame paper at ECEE 2026" style="aspect-ratio:16/9"><figcaption>Presenting at ECEE 2026, Berlin</figcaption></figure></div></li>
-<li class="stage"><div><div class="when">PhD 2025 · IIT Kanpur · Industry funded (PNC Infratech)</div><h3>Shear in prestressed concrete bridge girders</h3>
-<p>On a national highway bridge, partially continuous over three 25 m spans, all 380 girders developed shear cracking. I tested pretensioned girders with 0, 25, 50 and 75% strand debonding to failure, and developed the retrofit (epoxy injection and steel-plate shear strengthening), verified by a full load test.</p>
-<p class="meta">Results published in <em>PCI Journal</em>, <em>Structures</em> and <em>The Indian Concrete Journal</em>.</p></div>
-<div class="pics"><figure><img src="p_bridge.jpg" alt="Underside of the national highway bridge"><figcaption>The highway bridge</figcaption></figure><figure><img src="p_cracks.jpg" alt="Diagonal shear cracks marked on a girder web"><figcaption>Shear cracks on site</figcaption></figure><figure><img src="p_girder50.jpg" alt="Shear failure of a 50 percent debonded girder in the lab"><figcaption>50% debonded girder at failure</figcaption></figure><figure><img src="crack.jpg" alt="Diagonal shear crack in a fully bonded girder"><figcaption>Fully bonded girder</figcaption></figure></div></li>
-<li class="stage"><div><div class="when">MTech 2017 · IIIT Hyderabad · with BARC Mumbai &amp; Idaho National Laboratory, USA</div><h3>Ground motion for nuclear power plant siting</h3>
-<p>From 105 strong-motion records (22 events, M3.3–5.9) in the Idaho National Laboratory network, I estimated site attenuation (κ₀ ≈ 0.015 s) and path attenuation Q(f) = 35f<sup>0.96</sup>. These inputs feed ground-motion models and synthetic records for soil–structure interaction and fragility analysis.</p></div>
-<div class="pics"><figure><img src="p_inl.jpg" alt="Map of strong-motion stations on the Snake River Plain, Idaho"><figcaption>INL station network, Snake River Plain</figcaption></figure></div></li>
+<li class="stage now" data-t="vibration"><div><div class="when">2026 · TU Wien · Project lead · €27,000</div><h3>DYNACLAY: vibration of low-carbon earth</h3><div class="chips"><span>Vibration &amp; low-carbon materials</span></div><p>A pilot project I lead across three TU Wien institutes (Mechanics &amp; Structural Dynamics, Structural Concrete, Building Physics) on the dynamics and vibration control of textile-reinforced earth for floors and walls.</p><p>Laser-vibrometer modal tests identified eight bending modes between 69 and 490 Hz, the range where floor vibration is both felt and heard, which is what decides whether a low-carbon floor is comfortable to live with.</p></div><div class="pics"><figure class=""><img src="p_lab.jpg" alt="Laser vibrometer test setup" loading="lazy"><figcaption>Laser vibrometer setup</figcaption></figure><figure class=""><img src="p_panel.jpg" alt="Casting an earth panel" loading="lazy"><figcaption>Casting a textile-reinforced panel</figcaption></figure><figure class="wide"><img src="f_freq.jpg" alt="Chart of felt and heard frequency ranges against measured modes" loading="lazy" style="aspect-ratio:auto;object-fit:contain;background:#fff"><figcaption>What people feel and hear vs. measured modes</figcaption></figure><figure class=""><img src="p_mode1.jpg" alt="Measured mode shape" loading="lazy"><figcaption>Measured mode shape</figcaption></figure><figure class=""><img src="g_team.jpg" alt="DYNACLAY team" loading="lazy"><figcaption>The DYNACLAY team</figcaption></figure></div></li>
+<li class="stage now" data-t="hazard"><div><div class="when">2026 · TU Wien &amp; IIT Kanpur</div><h3>India’s seismic preparedness 25 years after Bhuj</h3><div class="chips"><span>Seismic hazard &amp; preparedness</span></div><p>Progress, gaps and engineering priorities since the M<sub>w</sub> 7.7 Bhuj earthquake of 2001. Codes and design have been strong since 2001, but performance is still lost in detailing, construction and supervision, compounded by an ageing building stock, expertise concentrated in big cities, thinner training and fading risk perception.</p><p class="meta"><em>Current Science</em> 2026; 18th ECEE, Berlin; op-ed in <em>Deccan Herald</em>.</p></div><div class="pics"><figure class=""><img src="b_bldg.jpg" alt="Collapsed buildings after the 2001 Bhuj earthquake" loading="lazy"><figcaption>Bhuj, 2001</figcaption></figure><figure class=""><img src="b_station.jpg" alt="Collapsed Bhachau railway station after the 2001 earthquake" loading="lazy"><figcaption>Bhachau station, 2001 (IITK photo)</figcaption></figure><figure class="wide"><img src="b_chain.jpg" alt="Slide: weakest links from codes to performance" loading="lazy" style="aspect-ratio:auto;object-fit:contain;background:#fff"><figcaption>Where performance is lost</figcaption></figure></div></li>
+<li class="stage " data-t="masonry retrofit"><div><div class="when">2025–2026 · IIT Kanpur</div><h3>Seismic retrofit of timber-framed masonry with ECC</h3><div class="chips"><span>Masonry &amp; heritage</span><span>Seismic retrofit</span></div><p>Shake-table tests on a full-scale traditional timber-framed (Dhajji-Dewari) masonry house, before and after strengthening with an Engineered Cementitious Composite overlay. The strengthened house showed no brick fall-out up to 0.75 g and no visible cracking in the ECC.</p><p class="meta">18th ECEE, Berlin 2026; NAMC 2027; <em>Earthquake Spectra</em> (under review).</p></div><div class="pics"><figure class=""><img src="t_before.jpg" alt="House before strengthening" loading="lazy"><figcaption>Before</figcaption></figure><figure class=""><img src="t_after.jpg" alt="House after ECC overlay" loading="lazy"><figcaption>After ECC overlay</figcaption></figure><figure class="wide"><img src="g_ecee_ecc.jpg" alt="Presenting ECC results at ECEE 2026" loading="lazy" style="aspect-ratio:16/9"><figcaption>Presenting at ECEE 2026, Berlin</figcaption></figure></div></li>
+<li class="stage " data-t="masonry"><div><div class="when">2025–2027 · IIT Kanpur</div><h3>Seismic assessment of a 19th-century lime-mortar palace</h3><div class="chips"><span>Masonry &amp; heritage</span></div><p>Seismic assessment of a nineteenth-century lime-mortar masonry palace for adaptive reuse, using a detailed finite element model of the whole complex to locate stress concentrations and identify where strengthening is needed before a new use.</p><p class="meta">15th North American Masonry Conference (NAMC 2027), with Prof. Durgesh C. Rai.</p></div><div class="pics"><figure class=""><img src="h_model.jpg" alt="Finite element model of the palace complex" loading="lazy" style="object-fit:contain;background:#fff"><figcaption>FE model of the palace</figcaption></figure><figure class=""><img src="h_contour.jpg" alt="Stress contours on the palace model" loading="lazy" style="object-fit:contain;background:#fff"><figcaption>Response contours</figcaption></figure></div></li>
+<li class="stage " data-t="steel"><div><div class="when">2025–2026 · IIT Kanpur</div><h3>Aluminium shear dampers for truss moment frames</h3><div class="chips"><span>Steel structures &amp; energy dissipation</span></div><p>Truss moment frames suit long-span industrial buildings but yield uncontrollably in primary members during earthquakes. I compared a bare frame, central dampers and side dampers below the bottom chord, all designed by performance-based plastic design.</p><p>Aluminium shear-yielding dampers raised lateral strength and confined inelastic demand to replaceable fuses while the frame stayed elastic. Central dampers preserved stiffness; side dampers gave more ductility and easy replacement.</p><p class="meta">13NCEE, Portland 2026; 18th ECEE, Berlin 2026.</p></div><div class="pics"><figure class="wide"><img src="t_pushover.jpg" alt="Pushover curves and yield mechanisms" loading="lazy" style="aspect-ratio:auto;object-fit:contain;background:#fff"><figcaption>Pushover response and yield locations</figcaption></figure><figure class="wide"><img src="g_ecee_tmf.jpg" alt="Presenting at ECEE 2026" loading="lazy" style="aspect-ratio:16/9"><figcaption>Presenting at ECEE 2026</figcaption></figure></div></li>
+<li class="stage " data-t="steel retrofit"><div><div class="when">2018–2025 · IIT Kanpur · alongside PhD</div><h3>Energy dissipation and retrofit of existing structures</h3><div class="chips"><span>Steel structures &amp; energy dissipation</span><span>Seismic retrofit</span></div><p>Applied research and consultancy alongside my PhD: retrofitting truss moment frames of an industrial steel structure with aluminium shear-yielding dampers as energy-dissipation devices, passive control of step-back hill buildings with the same dampers, and steel jacketing of reinforced concrete columns for seismic retrofit.</p><p class="meta">18th WCEE, Milan 2024 (step-back structures with Al-SYDs).</p></div><div class="pics"><figure class=""><img src="w_talk.jpg" alt="Presenting at WCEE 2024 Milan" loading="lazy"><figcaption>Presenting at WCEE 2024, Milan</figcaption></figure><figure class=""><img src="w_podium.jpg" alt="At the WCEE 2024 podium" loading="lazy"><figcaption>18th World Conference, Milan</figcaption></figure></div></li>
+<li class="stage " data-t="bridges retrofit"><div><div class="when">PhD 2017–2025 · IIT Kanpur · PNC Infratech</div><h3>Shear in prestressed concrete bridge girders</h3><div class="chips"><span>Bridges &amp; prestressed concrete</span><span>Seismic retrofit</span></div><p>On a national highway bridge, partially continuous over three 25 m spans, all 380 girders developed shear cracking. I tested pretensioned girders with 0, 25, 50 and 75% strand debonding to failure, and developed the retrofit (epoxy injection and steel-plate shear strengthening), verified by a full load test.</p><p class="meta"><em>PCI Journal</em>, <em>Structures</em>, <em>The Indian Concrete Journal</em>; BEI 2023 Rome; WCEE 2024 Milan.</p></div><div class="pics"><figure class=""><img src="p_bridge.jpg" alt="Underside of the highway bridge" loading="lazy"><figcaption>The highway bridge</figcaption></figure><figure class=""><img src="p_cracks.jpg" alt="Shear cracks on a girder web" loading="lazy"><figcaption>Shear cracks on site</figcaption></figure><figure class=""><img src="p_girder50.jpg" alt="50 percent debonded girder at failure" loading="lazy"><figcaption>50% debonded girder at failure</figcaption></figure><figure class=""><img src="r_bei.jpg" alt="Presenting at BEI 2023 Rome" loading="lazy"><figcaption>Presenting at BEI 2023, Rome</figcaption></figure></div></li>
+<li class="stage " data-t="hazard"><div><div class="when">MTech 2017 · IIIT Hyderabad · BARC Mumbai &amp; Idaho National Laboratory</div><h3>Ground motion for nuclear power plant siting</h3><div class="chips"><span>Seismic hazard &amp; preparedness</span></div><p>From 105 strong-motion records (22 events, M3.3–5.9) in the Idaho National Laboratory network, I estimated site attenuation (κ₀ ≈ 0.015 s) and path attenuation Q(f) = 35f<sup>0.96</sup>, inputs for ground-motion models and synthetic records used in soil–structure interaction and fragility analysis.</p></div><div class="pics"><figure class=""><img src="p_inl.jpg" alt="Strong-motion stations on the Snake River Plain" loading="lazy"><figcaption>INL station network</figcaption></figure></div></li>
 </ol>
 <h3>Research interests</h3>
 <div class="cols" id="themes"></div>
 </div></section>
-
+<style>
+.hls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:24px}
+.hl{border:1px solid var(--line);background:var(--bg);display:flex;flex-direction:column}
+.hl>img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;cursor:zoom-in}
+.hl>div{padding:16px 18px 20px}
+.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}
+.thumbs img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border:1px solid var(--line);cursor:zoom-in}
+.lb{position:fixed;inset:0;background:rgba(10,15,25,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:20px;flex-direction:column;gap:10px}
+.lb.on{display:flex}.lb img{max-width:100%;max-height:82vh;object-fit:contain}
+.lb p{color:#fff;margin:0;font-size:15px;text-align:center}
+.lb button{position:absolute;top:12px;right:16px;font:inherit;font-size:28px;background:none;border:0;color:#fff;cursor:pointer;min-width:44px;min-height:44px}
+</style>
+<section id="news" class="band alt"><div class="wrap">
+<h2>Recent highlights</h2>
+<div class="hls">
+<article class="hl"><img src="g_award.jpg" alt="Receiving the EAEE Young Researchers Award, ECEE 2026" loading="lazy"><div><div class="sm" style="color:var(--red);font-weight:600">September 2026 · Berlin</div><h3 style="margin:.2em 0">EAEE Young Researchers Award</h3><p class="mut sm" style="margin:0">At the 18th European Conference on Earthquake Engineering, where I presented three papers: aluminium shear dampers, ECC retrofit of Dhajji-Dewari masonry, and India’s progress since Bhuj 2001.</p><div class="thumbs"><img src="g_ecee_ecc.jpg" alt="Presenting the ECC paper" loading="lazy"><img src="g_ecee_tmf.jpg" alt="Presenting the TMF paper" loading="lazy"></div></div></article><article class="hl"><img src="g_ncee_chair.jpg" alt="Chairing a session at 13NCEE" loading="lazy"><div><div class="sm" style="color:var(--blue);font-weight:600">July 2026 · Portland, USA</div><h3 style="margin:.2em 0">13th U.S. National Conference on Earthquake Engineering</h3><p class="mut sm" style="margin:0">Presented two papers, chaired the session on seismic performance and retrofit of masonry and RC structures, and judged the EERI Seismic Design Competition. Also visited the Large Wave Flume at Oregon State University.</p><div class="thumbs"><img src="n_group.jpg" alt="With the IIT Kanpur group at 13NCEE" loading="lazy"><img src="n_bruneau.jpg" alt="With Prof. Michel Bruneau" loading="lazy"><img src="n_baker.jpg" alt="With Prof. Jack Baker" loading="lazy"><img src="g_osu_flume.jpg" alt="At the Large Wave Flume, Oregon State University" loading="lazy"></div></div></article><article class="hl"><img src="w_talk.jpg" alt="Presenting at WCEE 2024 Milan" loading="lazy"><div><div class="sm" style="color:var(--blue);font-weight:600">July 2024 · Milan, Italy</div><h3 style="margin:.2em 0">18th World Conference on Earthquake Engineering</h3><p class="mut sm" style="margin:0">Presented work on shear vulnerability of pretensioned girders under vertical ground motion and passive control of step-back structures with aluminium dampers.</p><div class="thumbs"><img src="w_podium.jpg" alt="At the WCEE 2024 podium" loading="lazy"><img src="w_habib.jpg" alt="With Ashraf Habibullah, founder of CSI" loading="lazy"><img src="w_csi.jpg" alt="At the CSI event, CityLife Milan" loading="lazy"></div></div></article><article class="hl"><img src="g_tum.jpg" alt="At the TUM Institute for Advanced Study" loading="lazy"><div><div class="sm" style="color:var(--blue);font-weight:600">2026 · TU Munich</div><h3 style="margin:.2em 0">Computational Simulation Lab Workshop</h3><p class="mut sm" style="margin:0">Institute for Advanced Study workshop on AI, reduced-order models and digital twins in structural engineering.</p></div></article><article class="hl"><img src="g_sciencecenter.jpg" alt="Giving a talk at the TU Wien Science Center" loading="lazy"><div><div class="sm" style="color:var(--blue);font-weight:600">2026 · TU Wien</div><h3 style="margin:.2em 0">Science Center talk</h3><p class="mut sm" style="margin:0">Interdisciplinary talk on why low-carbon materials must also deliver strength and serviceability to be trusted in real buildings.</p></div></article><article class="hl"><img src="c_cap.jpg" alt="At the IIT Kanpur convocation" loading="lazy"><div><div class="sm" style="color:var(--blue);font-weight:600">23 June 2025 · IIT Kanpur</div><h3 style="margin:.2em 0">PhD conferred at the 58th Convocation</h3><p class="mut sm" style="margin:0">Received the PhD in Civil Engineering; the celebrations were featured in the Kanpur press.</p><div class="thumbs"><img src="c_degree.jpg" alt="Receiving the PhD degree, Department of Civil Engineering" loading="lazy"><img src="g_convocation.jpg" alt="58th Convocation" loading="lazy"><img src="c_press.jpg" alt="Featured in Dainik Jagran i-next, 25 June 2025" loading="lazy"><img src="c_dance.jpg" alt="Convocation celebrations in the press" loading="lazy"></div></div></article>
+</div></div></section>
+<div class="lb" id="lb" role="dialog" aria-label="Photo viewer"><button aria-label="Close">×</button><img alt=""><p></p></div>
 <style>
 .tl{list-style:none;padding:0;margin:0}
 .tl li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -183,6 +201,15 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 </ul></div>
 </div></div></section>
 
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+.tabs button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;background:none;border:1.5px solid var(--line);color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.pubs{list-style:none;padding:0;margin:0}
+.pubs li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:8px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+.pubs .id{color:var(--red);font-weight:600}.pubs em{color:var(--mut)}.pubs b{font-weight:600}
+.pubs .tag{display:inline-block;font-size:13px;color:var(--blue);margin-left:6px}
+</style>
 <style>
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
 .tabs button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;background:none;border:1.5px solid var(--line);color:var(--ink);cursor:pointer}
@@ -331,6 +358,17 @@ function show(k){list.innerHTML=pubs.filter(p=>k=="all"||p[0]==k).map(p=>`<li><s
 tabs.innerHTML=kinds.map(k=>`<button data-k="${k[0]}">${k[1]}</button>`).join('');
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});
 show('all');
+}</script>
+<script>{
+const fb=document.querySelectorAll('#filters button'),ab=document.querySelectorAll('.area'),items=document.querySelectorAll('#projects .stage');
+function filt(f){items.forEach(li=>li.hidden=!(f=='all'||li.dataset.t.split(' ').includes(f)));
+ fb.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f==f));ab.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f==f))}
+fb.forEach(b=>b.addEventListener('click',()=>filt(b.dataset.f)));
+ab.forEach(b=>b.addEventListener('click',()=>{filt(b.dataset.f);document.getElementById('research').scrollIntoView()}));
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');
+document.addEventListener('click',e=>{const t=e.target;if(t.tagName=='IMG'&&t.closest('.pics,.hl,.thumbs')){li.src=t.src;li.alt=t.alt;lp.textContent=t.alt;lb.classList.add('on')}});
+lb.addEventListener('click',e=>{if(e.target!==li)lb.classList.remove('on')});
+document.addEventListener('keydown',e=>{if(e.key=='Escape')lb.classList.remove('on')});
 }</script>
 </body>
 </html>
