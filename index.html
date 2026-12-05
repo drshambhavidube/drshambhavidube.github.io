@@ -71,6 +71,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 .areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:10px;margin-top:8px}
 .area{font:inherit;text-align:left;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--blue);padding:14px 14px 16px;cursor:pointer;min-height:44px;color:var(--ink)}
 .area b{display:block;font-size:16px;line-height:1.25;margin-bottom:4px}.area span{font-size:13px;color:var(--mut)}
+@media(min-width:1100px){.areas{grid-template-columns:repeat(7,minmax(0,1fr))}}
 .area:hover,.area[aria-pressed=true]{border-top-color:var(--red);background:var(--soft)}
 </style>
 <section id="range" class="band alt"><div class="wrap">
