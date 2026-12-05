@@ -3,25 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Academic Homepage</title>
+<title>Dr. Shambhavi Dube</title>
+<meta name="description" content="Dr. Shambhavi Dube — structural engineer and researcher in experimental mechanics, prestressed concrete bridges, and earthquake engineering.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: formal, quiet, confident — a faculty candidate's page
-   IDEA: a scientific plate — a figure with leader-line callouts
-   PICTURE: abstract research diagram, nodes labelled by research themes
+/* VOICE: formal, confident — a structural engineer's faculty-candidate page
+   IDEA: a scientific plate — a test girder with load and crack callouts
+   PICTURE: prestressed girder under load, with leader lines to research themes
    COLOUR/TYPE: white, ink, carmine + prussian; Literata
-   LAYOUT: name + plate, then sections with a narrow side nav */
+   LAYOUT: hero + plate, then column grids per section */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#e7e9ee);--mut:light-dark(#555b66,#9aa1ad);--red:light-dark(#c1121f,#ef5560);--blue:light-dark(#0b4f8a,#6aa8e6);--line:light-dark(#e3e5ea,#252a33);--soft:light-dark(#f4f6f9,#161a21)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,serif;overflow-x:clip}
-h1,h2,h3{font-weight:600;line-height:1.1;text-wrap:balance;margin:0 0 .5em}
-h2{font-size:clamp(26px,3vw,34px)}a{color:var(--blue)}a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+h1,h2,h3{font-weight:600;line-height:1.15;text-wrap:balance;margin:0 0 .5em}
+h2{font-size:clamp(26px,3vw,34px)}h3{font-size:19px}a{color:var(--blue)}a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
-.band{padding:clamp(28px,4vw,64px) 0;border-top:1px solid var(--line)}
+.band{padding:clamp(28px,4vw,60px) 0;border-top:1px solid var(--line)}
+.alt{background:var(--soft)}
 .scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px;scroll-behavior:smooth}
-.note{font-size:13px;color:var(--mut)}
+.mut{color:var(--mut)}.sm{font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(18px,3vw,36px)}
+.list{list-style:none;padding:0;margin:0}.list li{padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.list span{display:block;color:var(--mut);font-size:14px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -34,132 +39,222 @@ nav b{font-weight:600;white-space:nowrap}
 nav .scroll{display:flex;gap:18px;margin-left:auto;font-size:15px}
 nav .scroll a{color:var(--ink);text-decoration:none;padding:10px 2px}
 nav .scroll a:hover{color:var(--red)}
-@media(max-width:700px){nav b{display:none}nav .scroll{margin-left:0}}
+@media(max-width:900px){nav b{display:none}nav .scroll{margin-left:0}}
 </style>
-<nav><div class="wrap"><b>Dr. Your Name</b><div class="scroll">
-<a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#cv">CV</a><a href="#contact">Contact</a>
+<nav><div class="wrap"><b>Dr. Shambhavi Dube</b><div class="scroll">
+<a href="#research">Research</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#awards">Awards</a><a href="#skills">Skills</a><a href="#service">Service</a><a href="#contact">Contact</a>
 </div></div></nav>
 
 <style>
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(32px,5vw,72px) 0}
-.hero h1{font-size:clamp(36px,5vw,52px);line-height:1.05}
-.hero .role{font-size:19px;color:var(--mut);margin:0 0 20px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(32px,5vw,64px) 0}
+.hero h1{font-size:clamp(36px,5vw,52px);line-height:1.05;margin-bottom:.3em}
+.role{font-size:19px;color:var(--mut);margin:0 0 18px}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-size:15px}
 .btn.p{background:var(--red);border-color:var(--red);color:#fff}
-.plate{position:relative;aspect-ratio:5/4;background:var(--soft);border:1px solid var(--line)}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:24px}
+.stats div{font-size:14px;color:var(--mut)}.stats b{display:block;font-size:30px;color:var(--ink);line-height:1.1}
+.plate{position:relative;aspect-ratio:5/4;background:var(--soft);border:1px solid var(--line);margin:0}
 .plate svg{position:absolute;inset:0;width:100%;height:100%}
 @media(max-width:760px){.hero{grid-template-columns:1fr}}
 </style>
 <header class="wrap hero">
 <div>
-<h1>Dr. Your Name</h1>
-<p class="role">PhD in Your Discipline, Your University · Seeking faculty positions at IITs and research institutes</p>
-<p>I work on a one-line description of your research problem, using your key methods. My goal is to explain the broader impact of your work in plain words a hiring committee will remember.</p>
-<div class="btns"><a class="btn p" href="#cv">Download CV</a><a class="btn" href="#publications">Publications</a><a class="btn" href="#contact">Get in touch</a></div>
+<h1>Dr. Shambhavi Dube</h1>
+<p class="role">Structural Engineer · Postdoctoral Fellow, TU Wien · PhD, IIT Kanpur</p>
+<p>I study how real structures (prestressed concrete bridges, timber, masonry and low-carbon earth) carry load, crack and fail, and how to make them safer. My work combines large-scale laboratory testing with nonlinear finite element modelling, with a focus on earthquake resilience and retrofitting.</p>
+<div class="stats"><div><b>5</b>journal articles</div><div><b>14</b>conference papers</div><div><b>3</b>countries of research</div></div>
+<div class="btns"><a class="btn p" href="#publications">Publications</a><a class="btn" href="#contact">Contact</a><a class="btn" href="https://www.linkedin.com/in/shambhavidube">LinkedIn</a></div>
 </div>
-<figure class="plate" style="margin:0" aria-label="Diagram of research themes">
+<figure class="plate" aria-label="Diagram of a prestressed girder under load, labelled with research themes">
 <svg viewBox="0 0 500 400" role="img">
-<defs><radialGradient id="g" cx=".4" cy=".35"><stop offset="0" stop-color="var(--bg)"/><stop offset="1" stop-color="var(--soft)"/></radialGradient></defs>
-<g stroke="var(--line)" stroke-width="1">
-<path d="M0 100H500M0 200H500M0 300H500M125 0V400M250 0V400M375 0V400"/></g>
-<g stroke="var(--ink)" stroke-width="1.4" fill="none" opacity=".55">
-<path d="M250 200 L120 110 M250 200 L390 100 M250 200 L110 300 M250 200 L395 300 M120 110 L390 100 M110 300 L395 300"/></g>
-<circle cx="250" cy="200" r="54" fill="url(#g)" stroke="var(--red)" stroke-width="2.5"/>
-<circle cx="250" cy="200" r="8" fill="var(--red)"/>
-<g fill="var(--bg)" stroke="var(--blue)" stroke-width="2.2">
-<circle cx="120" cy="110" r="22"/><circle cx="390" cy="100" r="22"/><circle cx="110" cy="300" r="22"/><circle cx="395" cy="300" r="22"/></g>
-<g font-family="Literata,serif" font-size="15" fill="var(--ink)">
-<text x="250" y="278" text-anchor="middle" font-weight="600">Core question</text>
-<text x="120" y="66" text-anchor="middle">Theme A</text>
-<text x="390" y="56" text-anchor="middle">Theme B</text>
-<text x="110" y="356" text-anchor="middle">Theme C</text>
-<text x="395" y="356" text-anchor="middle">Theme D</text></g>
+<g stroke="var(--line)"><path d="M0 100H500M0 200H500M0 300H500M125 0V400M250 0V400M375 0V400"/></g>
+<g fill="var(--red)"><path d="M250 92 l-10 -22 h20z"/><rect x="248" y="40" width="4" height="32"/></g>
+<text x="262" y="56" font-family="Literata,serif" font-size="14" fill="var(--red)">P</text>
+<rect x="60" y="100" width="380" height="54" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/>
+<rect x="60" y="100" width="380" height="12" fill="var(--soft)" stroke="var(--ink)" stroke-width="1"/>
+<g stroke="var(--blue)" stroke-width="2.5"><path d="M64 142H436"/><path d="M64 148H160" stroke-dasharray="5 4"/><path d="M340 148H436" stroke-dasharray="5 4"/></g>
+<g stroke="var(--red)" stroke-width="1.6" fill="none"><path d="M120 154 l10 -14 l-4 -10 l10 -14"/><path d="M150 154 l8 -16 l-2 -10 l8 -12"/><path d="M360 154 l-10 -14 l4 -10 l-10 -14"/></g>
+<g fill="var(--ink)"><path d="M60 154 l-12 20 h24z"/><circle cx="440" cy="166" r="11" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M425 178H455" stroke="var(--ink)" stroke-width="2"/></g>
+<g stroke="var(--mut)" stroke-width="1" fill="none"><path d="M140 125 L90 230"/><path d="M250 146 L250 230"/><path d="M400 145 L410 230"/></g>
+<g font-family="Literata,serif" font-size="14" fill="var(--ink)" text-anchor="middle">
+<text x="90" y="250">Shear &amp; fracture</text><text x="250" y="250">Debonded strands</text><text x="410" y="250">Retrofit</text></g>
+<g stroke="var(--ink)" stroke-width="1.5" fill="none" opacity=".7"><path d="M40 330 q30 -30 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0"/></g>
+<text x="250" y="375" font-family="Literata,serif" font-size="14" fill="var(--mut)" text-anchor="middle">Structural dynamics &amp; earthquake loading</text>
 </svg>
 </figure>
 </header>
-<p class="wrap note" style="margin-top:-24px">Sample layout — replace every line of text with your own details.</p>
 
-<style>
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,56px)}
-.facts{list-style:none;padding:0;margin:0;font-size:15px}
-.facts li{padding:10px 0;border-bottom:1px solid var(--line)}.facts span{display:block;color:var(--mut);font-size:13px}
-@media(max-width:760px){.two{grid-template-columns:1fr}}
-</style>
-<section id="about" class="band"><div class="wrap two">
-<div><h2>About</h2>
-<ul class="facts">
-<li><span>Current position</span>Postdoc / Research Associate, Institute</li>
-<li><span>PhD</span>Discipline, University, Year</li>
-<li><span>Advisor</span>Prof. Advisor Name</li>
-<li><span>Location</span>City, India</li></ul></div>
-<div><p>Write three or four sentences here. Start with what you study and why it matters. Then say what makes your approach distinctive, and what you will build as an independent faculty member: a lab, a line of work, collaborations with industry or other departments.</p>
-<p>Close with something human: the courses you love to teach, or the students you want to mentor. IIT selection committees read for research independence, teaching readiness and fit with the department, so make all three visible.</p></div>
-</div></section>
-
-<style>
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:8px}
-.card{border-top:3px solid var(--blue);padding:16px 0 0}
-.card h3{font-size:19px}.card p{margin:0;color:var(--mut);font-size:16px}
-</style>
 <section id="research" class="band"><div class="wrap">
-<h2>Research</h2>
-<p style="max-width:68ch">One paragraph summarising your research vision for the next five to ten years. Each theme below maps to a node in the diagram above.</p>
-<div class="cards" id="themes"></div>
+<h2>Research interests</h2>
+<div class="cols" id="themes"></div>
 </div></section>
 
 <style>
-.pubs{list-style:none;padding:0;margin:0;counter-reset:p}
-.pubs li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:8px;padding:14px 0;border-bottom:1px solid var(--line);counter-increment:p}
-.pubs li::before{content:"[" counter(p) "]";color:var(--red);font-weight:600}
-.pubs em{color:var(--mut)}.pubs .me{font-weight:600}
+.tl{list-style:none;padding:0;margin:0}
+.tl li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tl time{color:var(--red);font-weight:600;font-size:15px;white-space:nowrap}
+.tl p{margin:4px 0 0;font-size:16px;color:var(--mut)}
+.tl ul{margin:6px 0 0;padding-left:1.1em;font-size:16px}
+@media(max-width:600px){.tl li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section id="experience" class="band alt"><div class="wrap">
+<div class="cols" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">
+<div><h2>Research experience</h2>
+<ol class="tl">
+<li><time>2027</time><div><h3>Postdoctoral Fellow (incoming)</h3><p>Technical University of Munich, Chair of Structural Analysis · Host: Prof. Dr.-Ing. habil. Roland Wüchner</p><ul><li>High-fidelity digital twins for prestressed concrete bridges</li></ul></div></li>
+<li><time>Apr–Dec 2026</time><div><h3>Postdoctoral Fellow</h3><p>Technische Universität Wien, Vienna, Austria</p><ul><li>Performance of structures built with sustainable materials under multi-hazard loading</li><li>Leading the funded interdisciplinary project DYNACLAY on dynamics of low-carbon textile-reinforced earth</li></ul></div></li>
+<li><time>Jun 2025–Mar 2026</time><div><h3>Postdoctoral Fellow</h3><p>Indian Institute of Technology Kanpur</p><ul><li>Retrofitting of an industrial steel structure; energy dissipation of truss moment frames using Al-SYD</li><li>Shake-table testing of timber-framed masonry and strengthening with ECC</li><li>Proposal development and research mentoring</li></ul></div></li>
+</ol></div>
+<div><h2>Education</h2>
+<ol class="tl">
+<li><time>2025</time><div><h3>PhD, Civil Engineering (Structural)</h3><p>IIT Kanpur · CGPA 9.0/10 · Advisor: Prof. Durgesh C. Rai</p><ul><li>Dissertation: Effect of Strand Debonding on Shear Capacity of Pretensioned Concrete Bridge Girders</li></ul></div></li>
+<li><time>2017</time><div><h3>MTech, Computer Aided Structural Engineering</h3><p>IIIT Hyderabad · CGPA 9.18/10</p><ul><li>Thesis: Anelastic attenuation and decay factors from intra-plate ground motion records</li></ul></div></li>
+<li><time>2014</time><div><h3>BTech, Civil Engineering</h3><p>Uttar Pradesh Technical University, Lucknow · First division with honours</p></div></li>
+</ol>
+<h3 style="margin-top:28px">Funded projects</h3>
+<ul class="list">
+<li><span>2025–26 · PNC Infratech, Agra · Postdoctoral fellow</span>Design and Analysis of Box Culvert Minor Bridge</li>
+<li><span>2022–25 · PNC Infratech, Agra · Senior Research Assistant</span>Shear Performance of Partially Debonded Pretensioned Girders</li>
+</ul></div>
+</div></div></section>
+
+<style>
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
 .tabs button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;background:none;border:1.5px solid var(--line);color:var(--ink);cursor:pointer}
 .tabs button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.pubs{list-style:none;padding:0;margin:0}
+.pubs li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:8px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+.pubs .id{color:var(--red);font-weight:600}.pubs em{color:var(--mut)}.pubs b{font-weight:600}
+.pubs .tag{display:inline-block;font-size:13px;color:var(--blue);margin-left:6px}
 </style>
 <section id="publications" class="band"><div class="wrap">
 <h2>Publications</h2>
-<p class="note">Full list on <a href="https://scholar.google.com/">Google Scholar</a> · <a href="https://orcid.org/">ORCID</a>. Sample entries below.</p>
 <div class="tabs" id="ptabs"></div>
 <ol class="pubs" id="plist"></ol>
 </div></section>
 
-<section id="teaching" class="band"><div class="wrap two">
-<div><h2>Teaching &amp; mentoring</h2></div>
-<div><ul class="facts">
-<li><span>Teaching assistant · University, Year</span>Course name: tutorials, grading, lab sessions</li>
-<li><span>Guest lecture · Institute, Year</span>Topic of lecture</li>
-<li><span>Mentoring</span>Number of undergraduate / master's students co-supervised</li>
-<li><span>Courses I can teach</span>Core course 1 · Core course 2 · Elective on your specialty</li></ul></div>
+<section id="teaching" class="band alt"><div class="wrap">
+<h2>Teaching &amp; mentoring</h2>
+<div class="cols">
+<div><h3>Teaching assistant · IIT Kanpur, 2017–22</h3><ul class="list">
+<li><span>CE 272A · Undergraduate</span>Structural Analysis</li>
+<li><span>CE 371A · Undergraduate</span>Design of Steel Structures</li>
+<li><span>ESO 202A · Undergraduate (student tutor)</span>Mechanics of Solids</li>
+<li><span>CE 723A · Postgraduate</span>Finite Element Methods for Civil Engineering</li>
+<li><span>CE 629A · Postgraduate</span>Earthquake Analysis and Design of Structures</li>
+<li><span>CE 471A · UG &amp; PG</span>Special Topics: Bridge Design, Prestressed Concrete, Special Steel Structures</li></ul></div>
+<div><h3>Teaching assistant · IIIT Hyderabad, 2015–17</h3><ul class="list">
+<li><span>NPTEL, Ministry of Education · Postgraduate</span>Structural Dynamics</li>
+<li><span>Undergraduate</span>Soil Mechanics</li></ul>
+<h3 style="margin-top:28px">Mentoring &amp; outreach</h3><ul class="list">
+<li><span>Counselling Service, IIT Kanpur, 2018–20</span>Student guide and academic mentor for first-year postgraduates</li>
+<li><span>NICEE, IIT Kanpur, 2025 &amp; 2026</span>Judge, school speech competition on earthquake safety</li>
+<li><span>Orientation 2021–22</span>Invited talk on social responsibility</li>
+<li><span>Deccan Herald, 2 Feb 2026</span>Op-ed: “25 years after Bhuj, the seismic safety lesson is unfinished”</li></ul></div>
+</div></div></section>
+
+<section id="awards" class="band"><div class="wrap">
+<h2>Awards &amp; fellowships</h2>
+<div class="cols" id="awardlist"></div>
 </div></section>
 
-<section id="cv" class="band"><div class="wrap two">
-<div><h2>CV</h2></div>
-<div><p>Upload your CV as a PDF alongside this site and link it here. Keep it updated with grants, awards, talks and service.</p>
-<div class="btns"><a class="btn p" href="#cv">CV (PDF)</a><a class="btn" href="#cv">Research statement</a><a class="btn" href="#cv">Teaching statement</a></div></div>
-</div></section>
+<section id="skills" class="band alt"><div class="wrap">
+<h2>Skills</h2>
+<div class="cols">
+<div><h3>Experimental</h3><ul class="list">
+<li>Large-scale static tests on prestressed girders, pseudo-dynamic and shake-table testing</li>
+<li>LVDTs, strain gauges, load cells, extensometers, accelerometers, laser vibrometer, DIC</li>
+<li>UTMs, actuators, hydraulic jacks; prestressing and bridge load testing</li>
+<li>Certified crane and forklift operator (WIFI Wien/WKO Austria, 2026)</li></ul></div>
+<div><h3>Computational</h3><ul class="list">
+<li><span>Nonlinear FE</span>Abaqus/CAE (XFEM, CDP), Ansys, OpenSees, ETABS, SAP2000, Midas</li>
+<li><span>Bridge design</span>CSiBridge</li>
+<li><span>Data &amp; signals</span>SeismoSignal, Origin, Mathcad, Ncorr (DIC)</li>
+<li><span>Programming</span>MATLAB (advanced), LabVIEW, Python</li></ul></div>
+<div><h3>Languages &amp; memberships</h3><ul class="list">
+<li><span>Languages</span>English (CEFR C1), Hindi (native)</li>
+<li><span>Memberships</span>EERI, PCI, ASCE, ACI, NICEE, IStructE (Graduate), IGS Delhi Chapter</li></ul></div>
+</div></div></section>
+
+<section id="service" class="band"><div class="wrap">
+<h2>Service &amp; leadership</h2>
+<div class="cols">
+<div><h3>Professional service</h3><ul class="list">
+<li><span>Journal reviewer</span><em>Structures</em>; ASCE <em>Journal of Performance of Constructed Facilities</em></li>
+<li><span>13NCEE, Portland, 2026</span>Session Chair</li>
+<li><span>13NCEE, Portland, 2026</span>Judge, EERI Seismic Design Competition</li></ul></div>
+<div><h3>Institute service, IIT Kanpur</h3><ul class="list">
+<li><span>2021–23</span>Student representative, Senate PG Committee and Senate Students’ Affairs Committee</li>
+<li><span>COVID-19</span>Head Labs, COVID-19 Task Force; Institute coordinator for plasma support</li>
+<li><span>2019–21</span>President, Girls Hostel-1; Health Centre Users’ Committee</li>
+<li><span>2021–23</span>Institute Secretary, Games &amp; Sports Council; Deputy Contingent Leader, Inter-IIT Sports</li>
+<li><span>Athletics</span>Medals in 400 m, 800 m, 1500 m and 5K at regional and national meets</li></ul></div>
+</div></div></section>
 
 <style>
 footer{background:var(--ink);color:var(--bg);padding:clamp(28px,4vw,56px) 0}
 footer h2{color:var(--bg)}footer a{color:var(--bg)}
-footer .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;font-size:16px}
-footer span{display:block;opacity:.7;font-size:13px}
+footer .cols{font-size:16px}footer span{display:block;opacity:.7;font-size:13px}
 </style>
 <footer id="contact"><div class="wrap">
 <h2>Contact</h2>
-<div class="grid">
-<div><span>Email</span>yourname@institute.ac.in</div>
-<div><span>Office</span>Department, Institute, City</div>
-<div><span>Profiles</span><a href="https://scholar.google.com/">Scholar</a> · <a href="https://orcid.org/">ORCID</a> · <a href="https://www.linkedin.com/">LinkedIn</a></div>
-</div></div></footer>
+<div class="cols">
+<div><span>Email</span>shambhavi.iit@gmail.com</div>
+<div><span>Current affiliation</span>Technische Universität Wien, Vienna, Austria</div>
+<div><span>Profiles</span><a href="https://www.linkedin.com/in/shambhavidube">LinkedIn</a></div>
+</div>
+<p style="opacity:.6;font-size:13px;margin-top:28px">© 2026 Shambhavi Dube</p>
+</div></footer>
 
 <script>{
-const themes=[["Theme A","Short description of the first research direction and its key question."],["Theme B","Second direction: the methods or tools you develop."],["Theme C","Third direction: an application area or collaboration."],["Theme D","Future direction you will lead as faculty."]];
-document.getElementById('themes').innerHTML=themes.map(t=>`<div class="card"><h3>${t[0]}</h3><p>${t[1]}</p></div>`).join('');
-const pubs=[["journal","<span class='me'>Your Name</span>, Co-author, Advisor. Title of your best journal paper. <em>Journal Name</em>, Year."],["journal","Co-author, <span class='me'>Your Name</span>. Title of second journal paper. <em>Journal Name</em>, Year."],["conf","<span class='me'>Your Name</span>, Co-author. Title of conference paper. <em>Conference Name</em>, Year."],["preprint","<span class='me'>Your Name</span> et al. Title of work under review. <em>arXiv</em>, Year."]];
-const kinds=[["all","All"],["journal","Journals"],["conf","Conferences"],["preprint","Preprints"]];
+const themes=[
+["Experimental mechanics","Large-scale testing of concrete, timber and masonry structural systems."],
+["Nonlinear FE modelling","Fracture, damage and cracking behaviour, calibrated against experiments."],
+["Prestressed &amp; precast concrete","Shear behaviour of pretensioned girders and bridges, including strand debonding."],
+["Resilience &amp; retrofitting","Resilience-based assessment and strengthening of existing structures."],
+["Structural dynamics","Wave propagation and vibration control using metamaterials; seismic response."]];
+document.getElementById('themes').innerHTML=themes.map(t=>`<div style="border-top:3px solid var(--blue);padding-top:14px"><h3>${t[0]}</h3><p class="mut sm" style="margin:0">${t[1]}</p></div>`).join('');
+
+const awards=[
+["2027","Laura Bassi Postdoctoral Fellowship","Technical University of Munich"],
+["2026","EAEE Young Researchers Award","18th European Conference on Earthquake Engineering, Berlin"],
+["2021–22","Gymkhana All-Rounder Award","IIT Kanpur"],
+["2021–22","Gymkhana Community Service Award","IIT Kanpur, for COVID-19 contributions"],
+["2015–17","Dean’s List for Academic Excellence","IIIT Hyderabad, four semesters"],
+["2015–22","Government of India scholarships","JRF (IIIT Hyderabad) and SRF (IIT Kanpur)"]];
+document.getElementById('awardlist').innerHTML=awards.map(a=>`<div style="border-top:3px solid var(--red);padding-top:14px"><div class="sm" style="color:var(--red);font-weight:600">${a[0]}</div><h3 style="margin:.2em 0">${a[1]}</h3><p class="mut sm" style="margin:0">${a[2]}</p></div>`).join('');
+
+const D="<b>Dube, S.</b>";
+const pubs=[
+["j","J1",`${D}, Rai, D. C. (2025). Experimental investigation of shear capacity in partially debonded concrete I-girders. <em>Structures</em>, 82, 110517.`,"https://doi.org/10.1016/j.istruc.2025.110517"],
+["j","J2",`Rai, D. C., ${D}, Singhal, V. (2026). Rehabilitation for shear strength of prestressed concrete girders and continuity reinforcement of bridge deck slabs along with full load test verification. <em>PCI Journal</em>, 71(2).`,"https://doi.org/10.15554/pcij71.2-02"],
+["j","J3",`Vaishanav, P., ${D}, Rai, D. C. (2026). Collapse mechanism of a bridge-size RC box culvert following scour-induced loss of soil support. <em>ASCE J. Performance of Constructed Facilities</em> (forthcoming).`,"https://doi.org/10.1061/JPCFEV.CFENG-5596"],
+["j","J4",`${D}, Rai, D. C. (2026). Controlling shear behavior of strand debonded pretensioned bridge girders: An experimental study for Indian highway design practice. <em>The Indian Concrete Journal</em>, 100(3), 1–10.`,""],
+["j","J5",`${D}, Rai, D. C. (2026). The Mw 7.7 Bhuj earthquake at 25 years: what has changed in India’s earthquake preparedness, and what has not. <em>Current Science</em>, 130(8).`,"https://www.currentscience.ac.in/Volumes/130/08/0689.pdf"],
+["r","J6",`Raj, A., ${D}, Rai, D. C. A reliability-based framework for calibrating load rating and strengthening factors for existing highway bridges. <em>ASCE J. Bridge Engineering</em>.`,""],
+["r","J7",`${D}, Rai, D. C. Shear fracture analysis and strengthening of pretensioned concrete girders with partial strand debonding. <em>Structural Concrete</em>.`,""],
+["r","J8",`Kumar, K., ${D}, Rai, D. C. Dual-phase performance of intermediate cross bracings and lean-on systems in skewed and non-skewed steel composite bridges. <em>ASCE J. Bridge Engineering</em>.`,""],
+["r","J9",`Kumar, K., ${D}, Rai, D. C. Effectiveness of intermediate cross girders for load distribution and torsional control in skewed and non-skewed RC girder bridges. <em>Structures</em>.`,""],
+["r","J10",`${D}, Rai, D. C. Dynamic response of timber-framed masonry structures strengthened with engineered cementitious composites under shake table excitation. <em>Earthquake Spectra</em>.`,""],
+["c","C1",`${D}, Rai, D. C. (2026). Optimizing seismic response of truss moment frames using aluminum shear dampers. <em>13NCEE</em>, Portland, USA.`,""],
+["c","C2",`${D}, Rai, D. C. (2026). Shear vulnerability in debonded PSC bridge girders under vertical ground motion. <em>13NCEE</em>, Portland, USA.`,""],
+["c","C3",`${D}, Rai, D. C. (2026). Enhancing seismic resilience of truss moment frames using ductile energy-dissipating braces. <em>18th ECEE</em>, Berlin.`,""],
+["c","C4",`${D}, Rai, D. C. (2026). Earthquake response evolution in strengthened timber-masonry systems. <em>18th ECEE</em>, Berlin.`,""],
+["c","C5",`Rai, D. C., ${D} (2026). 25 years after the 2001 Bhuj earthquake: Progress of earthquake preparedness in India. <em>18th ECEE</em>, Berlin.`,""],
+["c","C6",`${D}, Etezad, D., Bakovic, T., Liberto, T., Preinstorfer, P., Taddei, F. (2027). How does poured earth vibrate? Dynamic characterisation of textile-reinforced clay panels. <em>Earth Builder Summit 2027</em>, Stuttgart.`,""],
+["c","C7",`${D}, Liberto, T., Preinstorfer, P., Taddei, F. (2027). Dynamics of textile-reinforced earth for low-carbon floors and walls. <em>COMPDYN 2027</em>, Crete.`,""],
+["c","C8",`${D}, Rai, D. C. (2027). Seismic performance assessment and strengthening needs for historic masonry buildings in India. <em>NAMC 2027</em>, San Antonio.`,""],
+["c","C9",`${D}, Rai, D. C. (2027). Behaviour of dry-laid brick infill in timber-framed walls with and without an ECC overlay. <em>NAMC 2027</em>, San Antonio.`,""],
+["c","C10",`${D}, Rai, D. C. (2024). Shear vulnerability assessment of pretensioned girders during vertical earthquake excitation. <em>18th WCEE</em>, Milan.`,""],
+["c","C11",`Rai, D. C., ${D}, Chugh, P. (2024). Passive control of step-back structures using aluminum shear yielding dampers. <em>18th WCEE</em>, Milan.`,""],
+["c","C12",`${D}, Rai, D. C. (2023). Experimental investigation of the effect of debonding on PSC girders. <em>BEI 2023</em>, Rome.`,""],
+["c","C13",`${D}, Thakkar, N., Rai, D. C. (2023). Unseating of bridge decks: codal provisions and fragility analysis. <em>BEI 2023</em>, Rome.`,""],
+["c","C14",`Rai, D. C., ${D} (2020). Influence of excessive debonding on behaviour of pre-tensioned girders. <em>Istanbul Bridge Conference 2020</em>.`,""],
+["b","B1",`Satyam, N., ${D}, Banerjee, R., et al. (2018). Determination of anelastic attenuation factor (Q) and decay factor (K) from ground motion records of the intra-plate region. In <em>Geotechnics for Natural and Engineered Sustainable Technologies</em>, Springer, 353–370.`,"https://doi.org/10.1007/978-981-10-7721-0"]];
+const kinds=[["all","All"],["j","Journal articles"],["r","Under review"],["c","Conference papers"],["b","Book chapter"]];
 const tabs=document.getElementById('ptabs'),list=document.getElementById('plist');
-function show(k){list.innerHTML=pubs.filter(p=>k=="all"||p[0]==k).map(p=>`<li><div>${p[1]}</div></li>`).join('');
+function show(k){list.innerHTML=pubs.filter(p=>k=="all"||p[0]==k).map(p=>`<li><span class="id">${p[1]}</span><div>${p[2]}${p[0]=="r"?'<span class="tag">Under review</span>':''}${p[3]?` <a href="${p[3]}">Link</a>`:''}</div></li>`).join('');
  tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==k))}
 tabs.innerHTML=kinds.map(k=>`<button data-k="${k[0]}">${k[1]}</button>`).join('');
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});
