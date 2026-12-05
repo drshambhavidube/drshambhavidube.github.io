@@ -262,7 +262,7 @@ const el=document.getElementById('map'),tip=document.getElementById('tip');
 fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then(r=>r.json()).then(w=>{
  const land=topojson.feature(w,w.objects.countries);
  const draw=()=>{const W=el.clientWidth,H=el.clientHeight;el.querySelector('svg')?.remove();
-  const pr=d3.geoNaturalEarth1().rotate([-85,0]).fitExtent([[10,10],[W-10,H-10]],{type:'MultiPoint',coordinates:[[-2,8],[-2,62],[-100,8],[-100,62]]});const pa=d3.geoPath(pr);
+  const pr=d3.geoNaturalEarth1().rotate([-90,0]).fitExtent([[20,16],[W-20,H-16]],{type:'MultiPoint',coordinates:[[-14,10],[-14,60],[-104,10],[-104,60]]});const pa=d3.geoPath(pr);
   const svg=d3.select(el).insert('svg','.tip').attr('viewBox',`0 0 ${W} ${H}`);
   svg.attr('style','overflow:hidden');svg.append('rect').attr('width',W).attr('height',H).attr('fill','#f3f6fa');
   svg.append('g').selectAll('path').data(land.features).join('path').attr('d',pa).attr('fill','#dfe6ee').attr('stroke','#fff').attr('stroke-width',.5);
@@ -274,7 +274,7 @@ fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then
   g.append('circle').attr('r',p=>p[4]==1?5:3.5).attr('fill',p=>p[4]==2?'#fff':base.has(p[0])?'#7a1f2b':'#1f3a5f').attr('stroke',p=>p[4]==2?'#1f3a5f':'#fff').attr('stroke-width',1.5).style('cursor','pointer')
    .on('mouseenter',(e,p)=>{const [x,y]=pr([p[1],p[2]]);tip.textContent=p[0]+' · '+p[3];tip.style.left=x+'px';tip.style.top=y+'px';tip.style.opacity=1}).on('mouseleave',()=>tip.style.opacity=0);
   if(W>560){const lab=["Kanpur","Vienna","Berlin","Milan","Rome","Portland","Hyderabad","Mumbai","San Antonio","Crete","Munich"];
-   g.filter(p=>lab.includes(p[0])).append('text').text(p=>p[0]).attr('x',7).attr('y',p=>['Milan','Hyderabad','Rome','Mumbai','Munich'].includes(p[0])?13:-6).attr('x',p=>['Munich','Mumbai'].includes(p[0])?-7:7).attr('text-anchor',p=>['Munich','Mumbai'].includes(p[0])?'end':'start').attr('font-size',11.5).attr('font-family','Inter,sans-serif').attr('fill','#1a2332').attr('paint-order','stroke').attr('stroke','#fff').attr('stroke-width',3);}
+   g.filter(p=>lab.includes(p[0])).append('text').text(p=>p[0]).attr('x',7).attr('y',p=>['Milan','Hyderabad','Rome','Mumbai','Munich'].includes(p[0])?13:-6).attr('x',p=>['Munich','Mumbai','San Antonio','Portland'].includes(p[0])?-7:7).attr('text-anchor',p=>['Munich','Mumbai','San Antonio','Portland'].includes(p[0])?'end':'start').attr('font-size',11.5).attr('font-family','Inter,sans-serif').attr('fill','#1a2332').attr('paint-order','stroke').attr('stroke','#fff').attr('stroke-width',3);}
  };
  draw();let t;new ResizeObserver(()=>{clearTimeout(t);t=setTimeout(draw,150)}).observe(el);
 }).catch(()=>{el.innerHTML='<p class="mut" style="padding:20px">Map could not load.</p>'});
