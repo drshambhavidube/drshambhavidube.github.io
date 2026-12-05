@@ -59,7 +59,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 <style>
 .hero-band{background:linear-gradient(135deg,#16304f 0%,#1f3a5f 55%,#2a4a73 100%);color:#fff;position:relative;overflow:hidden}
 .hero-band::after{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 85% 20%,rgba(232,201,160,.18),transparent 70%);pointer-events:none}
-.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(48px,7vw,96px) 0;position:relative;z-index:1}
+.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(48px,7vw,96px) clamp(72px,9vw,120px);position:relative;z-index:1}
 .kicker{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:#e8c9a0;background:rgba(232,201,160,.12);border:1px solid rgba(232,201,160,.35);padding:6px 12px;border-radius:999px;margin-bottom:20px}
 .kicker i{width:7px;height:7px;border-radius:50%;background:#e8c9a0;display:inline-block}
 .hero h1{font-size:clamp(40px,6vw,64px);line-height:1.02;margin:0 0 12px;color:#fff;letter-spacing:-.02em}
@@ -96,7 +96,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 <div class="wrap"><div class="stats"><div><b>5</b>journal articles</div><div><b>14</b>conference papers</div><div><b>9</b>research projects</div><div><b>3</b>countries of research</div></div></div>
 <style>
 .areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:10px;margin-top:8px}
-.area{font:inherit;text-align:left;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--blue);padding:14px 14px 16px;cursor:pointer;min-height:44px;color:var(--ink)}
+.area{font:inherit;text-align:left;display:flex;flex-direction:column;justify-content:flex-start;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--blue);padding:14px 14px 16px;cursor:pointer;min-height:44px;color:var(--ink)}
 .area b{display:block;font-size:16px;line-height:1.25;margin-bottom:4px}.area span{font-size:13px;color:var(--mut)}
 @media(min-width:1100px){.areas{grid-template-columns:repeat(7,minmax(0,1fr))}}
 .area:hover,.area[aria-pressed=true]{border-top-color:var(--red);background:var(--soft)}
