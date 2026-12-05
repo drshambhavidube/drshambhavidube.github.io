@@ -130,7 +130,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 <li><b>Prof. Neelima Satyam</b><span>IIT Indore · MTech advisor</span></li>
 <li><b>Dr. G. R. Reddy</b><span>BARC Mumbai · Outstanding Scientist (retd.) · MTech thesis supervisor</span></li>
 <li><b>Prof. K. S. Rao</b><span>IIT Delhi · MTech research project advisor</span></li>
-<li><b>Late Prof. S. K. Gupta</b><span>IIT (BHU) Varanasi · BTech project advisor</span></li>
+<li><b>Prof. S. K. Gupta †</b><span>IIT (BHU) Varanasi · BTech project advisor</span></li>
 <li><b>Prof. Philipp Preinstorfer, Dr. Tommaso Liberto</b><span>TU Wien · Research collaborators, DYNACLAY</span></li>
 <li><b>Dr. Vaibhav Singhal</b><span>Professor, IIT Patna · Research collaborator</span></li>
 <li><b>Dr. Pragya Vaishanav</b><span>Lead 3D Engineer, Stitch3D, USA · Research collaborator</span></li>
@@ -249,7 +249,7 @@ nav .scroll a:hover{color:#fff;text-decoration:underline}
 </style>
 <section id="footprint" class="band"><div class="wrap">
 <h2>Research footprint</h2>
-<p class="mut" style="max-width:70ch;margin-top:0">From IIT Kanpur to laboratories and conferences across Europe and North America. Hover over a point to see what took me there.</p>
+<p class="mut" style="max-width:70ch;margin-top:0">From India outward: laboratories and conferences across Europe to the west and North America to the east. Hover over a point to see what took me there.</p>
 <div class="mapwrap"><div id="map" aria-label="World map of places connected to my research"><div class="tip" id="tip"></div></div>
 <div class="legend"><span><i style="background:#7a1f2b"></i>Study and research base</span><span><i style="background:#1f3a5f"></i>Conference or visit</span><span><i style="background:#fff;border:2px solid #1f3a5f"></i>Upcoming 2027</span></div></div>
 </div></section>
@@ -262,7 +262,7 @@ const el=document.getElementById('map'),tip=document.getElementById('tip');
 fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then(r=>r.json()).then(w=>{
  const land=topojson.feature(w,w.objects.countries);
  const draw=()=>{const W=el.clientWidth,H=el.clientHeight;el.querySelector('svg')?.remove();
-  const pr=d3.geoNaturalEarth1().rotate([-15,0]).fitExtent([[10,10],[W-10,H-10]],{type:'MultiPoint',coordinates:[[-128,8],[100,8],[-128,62],[100,62]]});const pa=d3.geoPath(pr);
+  const pr=d3.geoNaturalEarth1().rotate([-85,0]).fitExtent([[10,10],[W-10,H-10]],{type:'MultiPoint',coordinates:[[-2,8],[-2,62],[-100,8],[-100,62]]});const pa=d3.geoPath(pr);
   const svg=d3.select(el).insert('svg','.tip').attr('viewBox',`0 0 ${W} ${H}`);
   svg.attr('style','overflow:hidden');svg.append('rect').attr('width',W).attr('height',H).attr('fill','#f3f6fa');
   svg.append('g').selectAll('path').data(land.features).join('path').attr('d',pa).attr('fill','#dfe6ee').attr('stroke','#fff').attr('stroke-width',.5);
@@ -299,7 +299,7 @@ fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json').then
 <ol class="tl">
 <li><time>2025</time><div><h3>PhD, Civil Engineering (Structural)</h3><p>IIT Kanpur · CGPA 9.0/10 · Advisor: Prof. Durgesh C. Rai</p><ul><li>Dissertation: Effect of Strand Debonding on Shear Capacity of Pretensioned Concrete Bridge Girders</li></ul></div></li>
 <li><time>2017</time><div><h3>MTech, Computer Aided Structural Engineering</h3><p>IIIT Hyderabad · CGPA 9.18/10</p><ul><li>Thesis, jointly with BARC Mumbai: Anelastic attenuation and decay factors from intra-plate ground motion records</li><li>Research project at IIT Delhi with Prof. K. S. Rao (2016): seismic behaviour of buildings on hill slopes</li></ul></div></li>
-<li><time>2014</time><div><h3>BTech, Civil Engineering</h3><p>Uttar Pradesh Technical University, Lucknow · First division with honours</p><ul><li>Project at IIT (BHU) Varanasi with Late Prof. S. K. Gupta (2014): anti-erosion and flood protection works in Zimithang township</li></ul></div></li>
+<li><time>2014</time><div><h3>BTech, Civil Engineering</h3><p>Uttar Pradesh Technical University, Lucknow · First division with honours</p><ul><li>Project at IIT (BHU) Varanasi with Prof. S. K. Gupta † (2014): anti-erosion and flood protection works in Zimithang township</li></ul></div></li>
 </ol>
 <h3 style="margin-top:28px">Funded projects</h3>
 <ul class="list">
